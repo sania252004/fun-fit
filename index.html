@@ -1,0 +1,2998 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fun &amp; Fit Club Abu Dhabi — Rentals, Kitesurf School, Shop &amp; Events</title>
+  <meta name="description" content="Fun &amp; Fit Club Abu Dhabi: Paddleboarding, Kitesurfing, Wing Foil, E-Foil, JetSki, Kayaking, Boat Cruises, Trips with Dogs, Equipment Shop &amp; Corporate Events at Yas Bay and Hudayriyat Island." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    /* ============================================================
+       BRAND TOKENS — Matched directly to the Fun & Fit Club logo
+       (Sunset Gold #F7CF41, Sunset Amber #FF9D14, Coral #F55F24,
+        Lagoon Aqua #28D0CA, Ocean Teal #17676E, Deep Sea #0B1F2E)
+       ============================================================ */
+    :root {
+      --sun-gold: #F7CF41;
+      --sun-gold-soft: #FDE57E;
+      --sun-amber: #FF9D14;
+      --sunset-coral: #F55F24;
+      --aqua: #28D0CA;
+      --aqua-dark: #1BB4AF;
+      --teal: #17676E;
+      --ocean-blue: #1B75BC;
+      --navy: #0B1F2E;
+      --navy-2: #122E42;
+      --navy-soft: #172F3F;
+      --ink: #172633;
+      --muted: #5A6B7A;
+      --surface: #FFFFFF;
+      --surface-alt: #F3F7F9;
+      --surface-sand: #FFF8EC;
+      --border: #E2EBF0;
+      --wa-green: #25D366;
+      --danger: #D9383A;
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --radius-pill: 999px;
+      --shadow-sm: 0 4px 16px rgba(11, 31, 46, 0.06);
+      --shadow-md: 0 12px 32px rgba(11, 31, 46, 0.11);
+      --shadow-lg: 0 24px 60px rgba(11, 31, 46, 0.22);
+      --font-display: 'Outfit', 'Cairo', system-ui, sans-serif;
+      --font-body: 'Plus Jakarta Sans', 'Cairo', system-ui, sans-serif;
+      --transition: 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    [dir="rtl"] {
+      --font-display: 'Cairo', 'Outfit', system-ui, sans-serif;
+      --font-body: 'Cairo', 'Plus Jakarta Sans', system-ui, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-body);
+      color: var(--ink);
+      background: var(--surface);
+      line-height: 1.55;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { max-width: 100%; display: block; }
+    button, input, select, textarea { font-family: inherit; }
+    a { color: inherit; text-decoration: none; }
+    .container { width: 100%; max-width: 1260px; margin: 0 auto; padding: 0 24px; }
+
+    /* ---------- TOP ANNOUNCEMENT & REAL CONTACT BAR ---------- */
+    .topbar {
+      background: linear-gradient(90deg, var(--sun-amber) 0%, #FFB52E 50%, var(--sun-gold) 100%);
+      color: var(--navy);
+      font-size: 0.83rem;
+      font-weight: 700;
+      position: relative;
+      z-index: 60;
+    }
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 40px;
+      flex-wrap: wrap;
+      padding: 6px 0;
+    }
+    .topbar-left, .topbar-right { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+    .topbar-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 3px 10px;
+      border-radius: var(--radius-pill);
+      background: rgba(11, 31, 46, 0.08);
+      transition: background var(--transition), transform var(--transition);
+    }
+    .topbar-link:hover { background: rgba(11, 31, 46, 0.16); transform: translateY(-1px); }
+    .topbar-perk {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-weight: 800;
+      letter-spacing: 0.01em;
+    }
+    .topbar-dot {
+      width: 8px; height: 8px; border-radius: 50%;
+      background: #0B7A43;
+      box-shadow: 0 0 0 0 rgba(11, 122, 67, 0.6);
+      animation: pulseDot 2s infinite;
+    }
+    @keyframes pulseDot {
+      0% { box-shadow: 0 0 0 0 rgba(11, 122, 67, 0.55); }
+      70% { box-shadow: 0 0 0 7px rgba(11, 122, 67, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(11, 122, 67, 0); }
+    }
+
+    /* ---------- HEADER / UNIFIED NAVIGATION ---------- */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 55;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(226, 235, 240, 0.9);
+      transition: box-shadow var(--transition), background var(--transition);
+    }
+    .site-header.scrolled { box-shadow: 0 10px 30px rgba(11, 31, 46, 0.09); background: rgba(255, 255, 255, 0.98); }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      height: 76px;
+    }
+    .brand-logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      flex-shrink: 0;
+    }
+    .brand-emblem {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      overflow: hidden;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(255, 157, 20, 0.35);
+      border: 2px solid var(--sun-gold);
+      background: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .brand-emblem img { width: 100%; height: 100%; object-fit: cover; }
+    .brand-emblem svg { width: 100%; height: 100%; display: block; }
+    .brand-wordmark {
+      display: flex;
+      flex-direction: column;
+      line-height: 1;
+    }
+    .brand-name {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 1.48rem;
+      letter-spacing: -0.02em;
+      color: var(--sun-amber);
+      background: linear-gradient(135deg, #F59E0B 0%, #F7CF41 60%, #FF8A00 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .brand-sub {
+      font-size: 0.67rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--teal);
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      list-style: none;
+    }
+    .nav-links a {
+      padding: 8px 11px;
+      border-radius: var(--radius-pill);
+      font-size: 0.87rem;
+      font-weight: 700;
+      color: var(--navy);
+      transition: all var(--transition);
+      white-space: nowrap;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      background: rgba(40, 208, 202, 0.14);
+      color: var(--teal);
+    }
+
+    .header-actions { display: flex; align-items: center; gap: 9px; flex-shrink: 0; }
+    .lang-toggle {
+      display: inline-flex;
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-pill);
+      overflow: hidden;
+      background: var(--surface-alt);
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      padding: 6px 10px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--muted);
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+    .lang-btn.active { background: var(--navy); color: var(--sun-gold); }
+
+    .icon-btn {
+      position: relative;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1.5px solid var(--border);
+      background: #fff;
+      color: var(--navy);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+    .icon-btn:hover { border-color: var(--aqua); background: rgba(40, 208, 202, 0.1); transform: translateY(-1px); }
+    .cart-badge {
+      position: absolute;
+      top: -4px;
+      right: -4px;
+      min-width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: var(--sunset-coral);
+      color: #fff;
+      font-size: 0.7rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 5px;
+      border: 2px solid #fff;
+      transition: transform 0.2s ease;
+    }
+    [dir="rtl"] .cart-badge { right: auto; left: -4px; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: var(--radius-pill);
+      font-weight: 800;
+      font-size: 0.9rem;
+      border: none;
+      cursor: pointer;
+      transition: all var(--transition);
+      white-space: nowrap;
+    }
+    .btn-sm { padding: 9px 16px; font-size: 0.83rem; }
+    .btn-gold {
+      background: linear-gradient(135deg, var(--sun-gold) 0%, var(--sun-amber) 100%);
+      color: var(--navy);
+      box-shadow: 0 8px 22px rgba(255, 157, 20, 0.35);
+    }
+    .btn-gold:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(255, 157, 20, 0.45); }
+    .btn-aqua {
+      background: linear-gradient(135deg, var(--aqua) 0%, #1EB4B0 100%);
+      color: var(--navy);
+      box-shadow: 0 8px 22px rgba(40, 208, 202, 0.32);
+    }
+    .btn-aqua:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(40, 208, 202, 0.44); }
+    .btn-wa {
+      background: linear-gradient(135deg, #25D366 0%, #1DAE53 100%);
+      color: #fff;
+      box-shadow: 0 8px 22px rgba(37, 211, 102, 0.32);
+    }
+    .btn-wa:hover { transform: translateY(-2px); filter: brightness(1.04); }
+    .btn-navy { background: var(--navy); color: #fff; }
+    .btn-navy:hover { background: var(--teal); transform: translateY(-2px); }
+    .btn-outline {
+      background: transparent;
+      border: 1.5px solid var(--border);
+      color: var(--navy);
+    }
+    .btn-outline:hover { border-color: var(--navy); background: var(--surface-alt); }
+    .btn-outline-light {
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(8px);
+      border: 1.5px solid rgba(255, 255, 255, 0.45);
+      color: #fff;
+    }
+    .btn-outline-light:hover { background: rgba(255, 255, 255, 0.24); border-color: var(--sun-gold); }
+
+    .mobile-menu-btn { display: none; }
+
+    /* ---------- INTERACTIVE HERO SECTION ---------- */
+    .hero {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      background: var(--navy);
+      color: #fff;
+      padding: 28px 0 22px;
+    }
+    .hero-bg-wrap {
+      position: absolute;
+      inset: -24px;
+      z-index: 0;
+      will-change: transform;
+      transition: transform 0.22s ease-out;
+    }
+    .hero-slide {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      opacity: 0;
+      transform: scale(1.05);
+      transition: opacity 0.9s ease, transform 6s ease-out;
+    }
+    .hero-slide.active { opacity: 1; transform: scale(1.0); }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background:
+        radial-gradient(circle at 72% 38%, rgba(40, 208, 202, 0.14) 0%, transparent 45%),
+        linear-gradient(110deg, rgba(11, 31, 46, 0.88) 0%, rgba(11, 31, 46, 0.58) 52%, rgba(11, 31, 46, 0.30) 100%),
+        linear-gradient(to top, rgba(11, 31, 46, 0.92) 0%, transparent 32%);
+      pointer-events: none;
+    }
+    [dir="rtl"] .hero-overlay {
+      background:
+        radial-gradient(circle at 28% 38%, rgba(40, 208, 202, 0.14) 0%, transparent 45%),
+        linear-gradient(250deg, rgba(11, 31, 46, 0.88) 0%, rgba(11, 31, 46, 0.58) 52%, rgba(11, 31, 46, 0.30) 100%),
+        linear-gradient(to top, rgba(11, 31, 46, 0.92) 0%, transparent 32%);
+    }
+    #heroCanvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 2;
+      pointer-events: none;
+    }
+    .hero-hotspots {
+      position: absolute;
+      inset: 0;
+      z-index: 4;
+      pointer-events: none;
+    }
+    .hotspot {
+      position: absolute;
+      pointer-events: auto;
+      transform: translate(-50%, -50%);
+      z-index: 5;
+    }
+    @media (max-width: 1180px) {
+      .hero-hotspots { display: none; }
+    }
+    .hotspot-pin {
+      width: 42px;
+      height: 42px;
+      padding: 0;
+      line-height: 0;
+      border-radius: 50%;
+      background: var(--sun-gold);
+      color: var(--navy);
+      border: 3px solid #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+      position: relative;
+      transition: transform var(--transition), background var(--transition);
+    }
+    .hotspot-pin svg { display: block; width: 18px; height: 18px; }
+    .hotspot-pin::after {
+      content: "";
+      position: absolute;
+      inset: -8px;
+      border-radius: 50%;
+      border: 2px solid var(--sun-gold);
+      animation: hotspotPulse 2.2s infinite;
+    }
+    .hotspot-pin:hover, .hotspot.open .hotspot-pin { transform: scale(1.14); background: var(--aqua); }
+    @keyframes hotspotPulse {
+      0% { transform: scale(0.85); opacity: 0.9; }
+      100% { transform: scale(1.65); opacity: 0; }
+    }
+    .hotspot-card {
+      position: absolute;
+      bottom: calc(100% + 14px);
+      left: 50%;
+      transform: translateX(-50%) translateY(8px);
+      width: 245px;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      color: var(--navy);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      box-shadow: var(--shadow-lg);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: all var(--transition);
+      border: 1px solid rgba(247, 207, 65, 0.6);
+    }
+    .hotspot.open .hotspot-card, .hotspot:hover .hotspot-card {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translateX(-50%) translateY(0);
+    }
+    .hotspot-card-tag {
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--teal);
+    }
+    .hotspot-card h4 { font-family: var(--font-display); font-size: 1rem; margin: 2px 0 4px; }
+    .hotspot-card p { font-size: 0.78rem; color: var(--muted); margin-bottom: 10px; line-height: 1.4; }
+    .hotspot-card-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .hotspot-price { font-weight: 900; color: var(--sunset-coral); font-size: 0.95rem; }
+
+    .hero-content {
+      position: relative;
+      z-index: 3;
+      padding: 18px 0 28px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(290px, 340px);
+      gap: 40px;
+      align-items: center;
+      pointer-events: none;
+    }
+    .hero-content > * { pointer-events: auto; }
+    .hero-left { max-width: 560px; }
+    .hero-badge-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.14);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: #fff;
+    }
+    .hero-pill.gold { background: rgba(247, 207, 65, 0.2); border-color: var(--sun-gold); color: var(--sun-gold); }
+    .hero-pill.aqua { background: rgba(40, 208, 202, 0.2); border-color: var(--aqua); color: #A6F7F4; }
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.2rem, 4.1vw, 3.65rem);
+      font-weight: 900;
+      line-height: 1.05;
+      letter-spacing: -0.025em;
+      margin-bottom: 12px;
+      text-shadow: 0 8px 30px rgba(0, 0, 0, 0.32);
+    }
+    .hero-title .accent { color: var(--sun-gold); }
+    .hero-title .accent-aqua { color: var(--aqua); }
+    .hero-desc {
+      font-size: 0.98rem;
+      line-height: 1.55;
+      color: rgba(255, 255, 255, 0.92);
+      max-width: 500px;
+      margin-bottom: 18px;
+    }
+    .hero-ctas { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; }
+    .hero-hint {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 0.79rem;
+      line-height: 1.4;
+      color: rgba(255, 255, 255, 0.84);
+      max-width: 520px;
+    }
+    .hero-hint .hint-dot {
+      flex-shrink: 0;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--sun-gold);
+      box-shadow: 0 0 0 4px rgba(247, 207, 65, 0.22);
+    }
+
+    /* Live Sea Conditions Floating Card (Right side of Hero) */
+    .hero-side-card {
+      justify-self: end;
+      width: 100%;
+      max-width: 330px;
+      background: rgba(11, 31, 46, 0.68);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      box-shadow: var(--shadow-lg);
+    }
+    .conditions-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      gap: 8px;
+    }
+    .conditions-title { font-size: 0.72rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--aqua); }
+    .conditions-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 10px; }
+    .cond-box {
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: var(--radius-sm);
+      padding: 8px 10px;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .cond-label { font-size: 0.68rem; color: rgba(255, 255, 255, 0.68); }
+    .cond-val { font-family: var(--font-display); font-size: 1.08rem; font-weight: 800; color: #fff; }
+    .cond-val small { font-size: 0.72rem; color: var(--sun-gold); font-weight: 700; }
+    .hero-switcher-vertical { display: flex; flex-direction: column; gap: 6px; }
+    .scene-tab {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 7px 11px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid transparent;
+      color: #fff;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all var(--transition);
+      text-align: left;
+    }
+    [dir="rtl"] .scene-tab { text-align: right; }
+    .scene-tab:hover { background: rgba(255, 255, 255, 0.15); }
+    .scene-tab.active {
+      background: rgba(247, 207, 65, 0.18);
+      border-color: var(--sun-gold);
+      color: var(--sun-gold);
+    }
+    .scene-tab .price-tag { font-size: 0.75rem; opacity: 0.88; }
+
+    /* Hero Bottom Quick-Book Bar */
+    .hero-bottom {
+      position: relative;
+      z-index: 6;
+      padding-bottom: 4px;
+    }
+    .quick-book {
+      background: rgba(255, 255, 255, 0.98);
+      color: var(--navy);
+      border-radius: var(--radius-lg);
+      padding: 14px 16px;
+      box-shadow: var(--shadow-lg);
+      display: grid;
+      grid-template-columns: 1.55fr 1.15fr 0.9fr 0.72fr auto;
+      gap: 12px;
+      align-items: end;
+      border: 2px solid rgba(247, 207, 65, 0.65);
+    }
+    .qb-field label {
+      display: block;
+      font-size: 0.71rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--teal);
+      margin-bottom: 5px;
+    }
+    .qb-field select, .qb-field input {
+      width: 100%;
+      height: 44px;
+      padding: 0 12px;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--navy);
+      font-size: 0.88rem;
+      font-weight: 700;
+      outline: none;
+      transition: border-color var(--transition);
+    }
+    .qb-field select:focus, .qb-field input:focus { border-color: var(--aqua); background: #fff; }
+    .qb-submit { height: 44px; padding: 0 24px; }
+
+    /* ---------- TRUST & STATS STRIP ---------- */
+    .trust-strip {
+      background: var(--navy);
+      color: #fff;
+      border-top: 3px solid var(--sun-gold);
+      padding: 20px 0;
+    }
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .trust-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: rgba(40, 208, 202, 0.16);
+      color: var(--sun-gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 1.25rem;
+    }
+    .trust-num { font-family: var(--font-display); font-weight: 900; font-size: 1.15rem; line-height: 1.1; }
+    .trust-lbl { font-size: 0.78rem; color: rgba(255, 255, 255, 0.72); }
+
+    /* ---------- GENERIC SECTION STYLING ---------- */
+    section.block { padding: 80px 0; }
+    section.block.alt { background: var(--surface-alt); }
+    section.block.sand { background: var(--surface-sand); }
+    section.block.dark { background: var(--navy); color: #fff; }
+    .sec-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 36px;
+      flex-wrap: wrap;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--sunset-coral);
+      margin-bottom: 8px;
+    }
+    .eyebrow.aqua { color: var(--teal); }
+    .eyebrow.gold { color: var(--sun-gold); }
+    .sec-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.9rem, 3.4vw, 2.7rem);
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      line-height: 1.12;
+    }
+    .sec-desc { color: var(--muted); max-width: 580px; margin-top: 8px; font-size: 0.98rem; }
+    .dark .sec-desc { color: rgba(255, 255, 255, 0.76); }
+
+    /* ---------- FILTER CHIPS ---------- */
+    .filter-bar { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 28px; }
+    .chip {
+      padding: 9px 18px;
+      border-radius: var(--radius-pill);
+      border: 1.5px solid var(--border);
+      background: #fff;
+      color: var(--navy);
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+    .chip:hover { border-color: var(--aqua); color: var(--teal); }
+    .chip.active {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: var(--sun-gold);
+      box-shadow: 0 6px 18px rgba(11, 31, 46, 0.18);
+    }
+
+    /* ---------- ACTIVITY / RENTAL CARDS ---------- */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .cards-grid.four { grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .card {
+      background: #fff;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+    }
+    .card:hover { transform: translateY(-6px); box-shadow: var(--shadow-md); border-color: rgba(40, 208, 202, 0.6); }
+    .card-media {
+      position: relative;
+      height: 210px;
+      overflow: hidden;
+      background: linear-gradient(135deg, var(--teal), var(--navy));
+    }
+    .card-media img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s ease; }
+    .card:hover .card-media img { transform: scale(1.07); }
+    .card-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      padding: 5px 11px;
+      border-radius: var(--radius-pill);
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      background: var(--sun-gold);
+      color: var(--navy);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+    }
+    [dir="rtl"] .card-badge { left: auto; right: 12px; }
+    .card-badge.coral { background: var(--sunset-coral); color: #fff; }
+    .card-badge.aqua { background: var(--aqua); color: var(--navy); }
+    .card-loc {
+      position: absolute;
+      bottom: 10px;
+      left: 12px;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      background: rgba(11, 31, 46, 0.72);
+      backdrop-filter: blur(6px);
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 700;
+    }
+    [dir="rtl"] .card-loc { left: auto; right: 12px; }
+    .card-body { padding: 18px; display: flex; flex-direction: column; flex: 1; }
+    .card-cat { font-size: 0.7rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: var(--teal); margin-bottom: 4px; }
+    .card-title { font-family: var(--font-display); font-size: 1.18rem; font-weight: 800; margin-bottom: 6px; color: var(--navy); }
+    .card-text { font-size: 0.86rem; color: var(--muted); flex: 1; margin-bottom: 14px; }
+    .card-meta {
+      display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+      font-size: 0.76rem; font-weight: 700; color: var(--ink);
+      padding-bottom: 12px; border-bottom: 1px dashed var(--border); margin-bottom: 12px;
+    }
+    .card-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .price-block .price-main { font-family: var(--font-display); font-size: 1.32rem; font-weight: 900; color: var(--navy); line-height: 1; }
+    .price-block .price-unit { font-size: 0.72rem; color: var(--muted); font-weight: 600; }
+    .card-btns { display: flex; gap: 6px; }
+
+    /* ---------- SCHOOL / LESSONS COMPARATOR ---------- */
+    .school-tabs { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 26px; }
+    .school-tab {
+      padding: 12px 20px;
+      border-radius: var(--radius-md);
+      border: 2px solid var(--border);
+      background: #fff;
+      font-weight: 800;
+      font-size: 0.9rem;
+      color: var(--navy);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all var(--transition);
+    }
+    .school-tab:hover { border-color: var(--aqua); }
+    .school-tab.active {
+      background: linear-gradient(135deg, var(--teal), var(--navy));
+      border-color: var(--teal);
+      color: var(--sun-gold);
+      box-shadow: var(--shadow-md);
+    }
+    .school-panel {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 32px;
+      background: #fff;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+    }
+    .school-visual {
+      position: relative;
+      min-height: 360px;
+      background: var(--navy);
+    }
+    .school-visual img { width: 100%; height: 100%; object-fit: cover; }
+    .school-visual-badge {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      right: 20px;
+      background: rgba(11, 31, 46, 0.82);
+      backdrop-filter: blur(10px);
+      color: #fff;
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      border-left: 4px solid var(--sun-gold);
+    }
+    [dir="rtl"] .school-visual-badge { border-left: none; border-right: 4px solid var(--sun-gold); }
+    .school-info { padding: 32px; display: flex; flex-direction: column; justify-content: center; }
+    .tier-list { display: flex; flex-direction: column; gap: 10px; margin: 18px 0 22px; }
+    .tier-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 13px 16px;
+      border-radius: var(--radius-md);
+      background: var(--surface-alt);
+      border: 1.5px solid transparent;
+      transition: all var(--transition);
+    }
+    .tier-row:hover { border-color: var(--aqua); background: #fff; box-shadow: var(--shadow-sm); }
+    .tier-name { font-weight: 800; color: var(--navy); font-size: 0.95rem; }
+    .tier-sub { font-size: 0.77rem; color: var(--muted); }
+    .tier-right { display: flex; align-items: center; gap: 12px; }
+    .tier-price { font-family: var(--font-display); font-weight: 900; font-size: 1.18rem; color: var(--sunset-coral); white-space: nowrap; }
+
+    /* ---------- UPCOMING EVENT SPOTLIGHT (Phase 1 Growth Plan) ---------- */
+    .event-banner {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 32px;
+      background: linear-gradient(135deg, var(--navy) 0%, var(--teal) 100%);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      color: #fff;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      border: 2px solid rgba(247, 207, 65, 0.45);
+    }
+    .event-content { padding: 40px; position: relative; z-index: 2; }
+    .event-visual { position: relative; min-height: 320px; }
+    .event-visual img { width: 100%; height: 100%; object-fit: cover; }
+    .event-visual::after {
+      content: "";
+      position: absolute; inset: 0;
+      background: linear-gradient(90deg, rgba(23, 103, 110, 0.75) 0%, transparent 45%);
+    }
+    [dir="rtl"] .event-visual::after {
+      background: linear-gradient(270deg, rgba(23, 103, 110, 0.75) 0%, transparent 45%);
+    }
+    .countdown { display: flex; gap: 12px; margin: 22px 0; flex-wrap: wrap; }
+    .cd-box {
+      min-width: 72px;
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(247, 207, 65, 0.35);
+      text-align: center;
+    }
+    .cd-num { font-family: var(--font-display); font-size: 1.7rem; font-weight: 900; color: var(--sun-gold); line-height: 1; }
+    .cd-lbl { font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.08em; opacity: 0.8; margin-top: 3px; }
+    .event-ctas { display: flex; gap: 10px; flex-wrap: wrap; }
+
+    /* ---------- INTERACTIVE LOCATIONS MAP ---------- */
+    .locations-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 28px; align-items: stretch; }
+    .map-stage {
+      position: relative;
+      background: linear-gradient(155deg, #0D354F 0%, #17676E 65%, #1D8E95 100%);
+      border-radius: var(--radius-lg);
+      min-height: 390px;
+      overflow: hidden;
+      padding: 24px;
+      color: #fff;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .map-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+    .map-pin {
+      position: absolute;
+      transform: translate(-50%, -100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      cursor: pointer;
+      z-index: 4;
+      background: none;
+      border: none;
+      color: #fff;
+      transition: transform var(--transition);
+    }
+    .map-pin:hover, .map-pin.active { transform: translate(-50%, -108%) scale(1.1); }
+    .map-pin-label {
+      background: rgba(11, 31, 46, 0.9);
+      border: 1.5px solid var(--sun-gold);
+      padding: 5px 11px;
+      border-radius: var(--radius-pill);
+      font-size: 0.76rem;
+      font-weight: 800;
+      white-space: nowrap;
+      margin-bottom: 5px;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+    }
+    .map-pin.active .map-pin-label { background: var(--sun-gold); color: var(--navy); }
+    .map-pin-dot {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: var(--sunset-coral);
+      border: 3px solid #fff;
+      box-shadow: 0 0 0 6px rgba(245, 95, 36, 0.35);
+    }
+    .map-pin.active .map-pin-dot { background: var(--aqua); box-shadow: 0 0 0 8px rgba(40, 208, 202, 0.4); }
+    .loc-detail-card {
+      background: #fff;
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .loc-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
+    .loc-meta-list { display: flex; flex-direction: column; gap: 10px; margin: 16px 0; }
+    .loc-meta-row {
+      display: flex; gap: 10px; align-items: flex-start;
+      padding: 10px 12px; border-radius: var(--radius-sm); background: var(--surface-alt);
+      font-size: 0.87rem;
+    }
+    .loc-tags { display: flex; gap: 6px; flex-wrap: wrap; margin: 12px 0 20px; }
+    .loc-tag {
+      padding: 5px 11px; border-radius: var(--radius-pill);
+      background: rgba(40, 208, 202, 0.14); color: var(--teal);
+      font-size: 0.75rem; font-weight: 800;
+    }
+
+    /* ---------- CORPORATE QUOTE BUILDER ---------- */
+    .corp-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 28px; align-items: start; }
+    .corp-form {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+    }
+    .corp-summary {
+      background: linear-gradient(155deg, #fff 0%, #F4FAFB 100%);
+      color: var(--navy);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-lg);
+      border: 2px solid var(--sun-gold);
+      position: sticky;
+      top: 98px;
+    }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 16px; }
+    .f-group label { display: block; font-size: 0.78rem; font-weight: 700; margin-bottom: 6px; color: rgba(255, 255, 255, 0.88); }
+    .f-group input, .f-group select {
+      width: 100%; height: 44px; padding: 0 12px;
+      border-radius: var(--radius-sm);
+      border: 1.5px solid rgba(255, 255, 255, 0.2);
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff; font-size: 0.9rem; outline: none;
+    }
+    .f-group input::placeholder { color: rgba(255, 255, 255, 0.5); }
+    .f-group select option { color: var(--navy); }
+    .range-wrap { margin: 8px 0 18px; }
+    .range-wrap input[type="range"] { width: 100%; accent-color: var(--sun-gold); height: 8px; cursor: pointer; }
+    .check-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 9px; margin-top: 8px; }
+    .check-pill {
+      display: flex; align-items: center; gap: 8px;
+      padding: 10px 12px; border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.08);
+      border: 1.5px solid rgba(255, 255, 255, 0.16);
+      cursor: pointer; font-size: 0.84rem; font-weight: 700;
+      transition: all var(--transition);
+    }
+    .check-pill input { accent-color: var(--sun-gold); width: 16px; height: 16px; }
+    .check-pill.checked { background: rgba(247, 207, 65, 0.18); border-color: var(--sun-gold); color: var(--sun-gold); }
+    .quote-total {
+      font-family: var(--font-display);
+      font-size: 2.35rem;
+      font-weight: 900;
+      color: var(--teal);
+      line-height: 1.05;
+      margin: 6px 0 4px;
+    }
+    .quote-line { display: flex; justify-content: space-between; font-size: 0.86rem; padding: 7px 0; border-bottom: 1px dashed var(--border); }
+
+    /* ---------- REVIEWS, BLOG & FAQ ---------- */
+    .reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .review-card {
+      background: #fff; border-radius: var(--radius-md); padding: 22px;
+      border: 1px solid var(--border); box-shadow: var(--shadow-sm);
+    }
+    .stars { color: #F59E0B; font-size: 1rem; letter-spacing: 2px; margin-bottom: 10px; }
+    .review-quote { font-size: 0.9rem; color: var(--ink); margin-bottom: 14px; }
+    .review-author { display: flex; align-items: center; justify-content: space-between; font-size: 0.8rem; color: var(--muted); font-weight: 700; }
+
+    .faq-list { max-width: 880px; margin: 0 auto; display: flex; flex-direction: column; gap: 12px; }
+    .faq-item {
+      background: #fff; border: 1.5px solid var(--border);
+      border-radius: var(--radius-md); overflow: hidden;
+      transition: border-color var(--transition);
+    }
+    .faq-item.open { border-color: var(--aqua); box-shadow: var(--shadow-sm); }
+    .faq-q {
+      width: 100%; background: none; border: none;
+      padding: 18px 22px; text-align: left;
+      display: flex; align-items: center; justify-content: space-between; gap: 14px;
+      font-size: 0.98rem; font-weight: 800; color: var(--navy); cursor: pointer;
+    }
+    [dir="rtl"] .faq-q { text-align: right; }
+    .faq-icon {
+      width: 30px; height: 30px; border-radius: 50%;
+      padding: 0; line-height: 0;
+      background: var(--surface-alt); color: var(--teal);
+      display: inline-flex; align-items: center; justify-content: center;
+      flex-shrink: 0; transition: transform var(--transition), background var(--transition), color var(--transition);
+    }
+    .faq-icon svg { display: block; width: 14px; height: 14px; }
+    .faq-item.open .faq-icon { transform: rotate(45deg); background: var(--sun-gold); color: var(--navy); }
+    .faq-a { max-height: 0; overflow: hidden; transition: max-height 0.35s ease; }
+    .faq-a-inner { padding: 0 22px 18px; font-size: 0.9rem; color: var(--muted); line-height: 1.6; }
+
+    /* ---------- FOOTER ---------- */
+    .site-footer {
+      background: var(--navy);
+      color: rgba(255, 255, 255, 0.86);
+      padding: 64px 0 26px;
+      border-top: 4px solid var(--sun-gold);
+    }
+    .footer-grid { display: grid; grid-template-columns: 1.35fr 0.85fr 0.9fr 1.1fr; gap: 36px; margin-bottom: 42px; }
+    .footer-title {
+      font-family: var(--font-display);
+      font-size: 1rem; font-weight: 800; color: var(--sun-gold);
+      margin-bottom: 14px;
+    }
+    .footer-links { list-style: none; display: flex; flex-direction: column; gap: 9px; font-size: 0.88rem; }
+    .footer-links a:hover { color: var(--aqua); }
+    .social-row { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
+    .social-btn {
+      width: 40px; height: 40px; border-radius: 50%;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      display: inline-flex; align-items: center; justify-content: center;
+      color: #fff; font-weight: 800; font-size: 0.78rem;
+      transition: all var(--transition);
+    }
+    .social-btn:hover { background: var(--aqua); color: var(--navy); transform: translateY(-2px); border-color: var(--aqua); }
+    .footer-bottom {
+      padding-top: 22px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 14px; flex-wrap: wrap; font-size: 0.8rem; color: rgba(255, 255, 255, 0.62);
+    }
+
+    /* ---------- FLOATING WIDGETS (AI BOT & WHATSAPP) ---------- */
+    .fab-stack {
+      position: fixed;
+      bottom: 18px;
+      right: 18px;
+      z-index: 80;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 8px;
+    }
+    [dir="rtl"] .fab-stack { right: auto; left: 18px; align-items: flex-start; }
+    .ai-fab {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 15px;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(135deg, var(--navy) 0%, var(--teal) 100%);
+      color: #fff;
+      border: 2px solid var(--sun-gold);
+      box-shadow: 0 12px 28px rgba(11, 31, 46, 0.3);
+      font-weight: 800;
+      font-size: 0.82rem;
+      cursor: pointer;
+      transition: transform var(--transition);
+    }
+    .ai-fab:hover { transform: translateY(-2px) scale(1.03); }
+    .wa-fab {
+      width: 46px; height: 46px; border-radius: 50%;
+      background: var(--wa-green); color: #fff;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 10px 24px rgba(37, 211, 102, 0.38);
+      transition: transform var(--transition);
+    }
+    .wa-fab:hover { transform: scale(1.08); }
+
+    /* ---------- AI ASSISTANT CHAT PANEL ---------- */
+    .chat-window {
+      position: fixed;
+      bottom: 92px;
+      right: 22px;
+      width: min(380px, calc(100vw - 32px));
+      height: 510px;
+      max-height: calc(100vh - 120px);
+      background: #fff;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      border: 2px solid var(--sun-gold);
+      z-index: 95;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(18px) scale(0.96);
+      transition: all var(--transition);
+    }
+    [dir="rtl"] .chat-window { right: auto; left: 22px; }
+    .chat-window.open { opacity: 1; visibility: visible; transform: translateY(0) scale(1); }
+    .chat-head {
+      background: linear-gradient(135deg, var(--navy), var(--teal));
+      color: #fff;
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .chat-body {
+      flex: 1;
+      padding: 14px;
+      overflow-y: auto;
+      background: var(--surface-alt);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .msg {
+      max-width: 86%;
+      padding: 10px 13px;
+      border-radius: 14px;
+      font-size: 0.85rem;
+      line-height: 1.48;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    }
+    .msg.bot { background: #fff; color: var(--ink); align-self: flex-start; border-bottom-left-radius: 4px; border: 1px solid var(--border); }
+    .msg.user { background: var(--navy); color: #fff; align-self: flex-end; border-bottom-right-radius: 4px; }
+    .chat-chips { display: flex; gap: 6px; flex-wrap: wrap; padding: 8px 12px; background: #fff; border-top: 1px solid var(--border); }
+    .chat-chip {
+      font-size: 0.72rem; font-weight: 700;
+      padding: 5px 10px; border-radius: var(--radius-pill);
+      background: rgba(40, 208, 202, 0.14); color: var(--teal);
+      border: 1px solid rgba(40, 208, 202, 0.4);
+      cursor: pointer; transition: all var(--transition);
+    }
+    .chat-chip:hover { background: var(--aqua); color: var(--navy); }
+    .chat-input-row {
+      display: flex; gap: 8px; padding: 10px 12px; background: #fff; border-top: 1px solid var(--border);
+    }
+    .chat-input-row input {
+      flex: 1; height: 40px; border-radius: var(--radius-pill);
+      border: 1.5px solid var(--border); padding: 0 14px; font-size: 0.86rem; outline: none;
+    }
+    .chat-input-row input:focus { border-color: var(--aqua); }
+
+    /* ---------- DRAWERS & MODALS ---------- */
+    .backdrop {
+      position: fixed; inset: 0; background: rgba(11, 31, 46, 0.6);
+      backdrop-filter: blur(4px); z-index: 100;
+      opacity: 0; visibility: hidden; transition: all 0.25s ease;
+    }
+    .backdrop.open { opacity: 1; visibility: visible; }
+    .drawer {
+      position: fixed; top: 0; right: 0; bottom: 0;
+      width: min(440px, 100vw);
+      background: #fff; z-index: 110;
+      display: flex; flex-direction: column;
+      box-shadow: -20px 0 60px rgba(11, 31, 46, 0.25);
+      transform: translateX(100%);
+      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    [dir="rtl"] .drawer { right: auto; left: 0; transform: translateX(-100%); }
+    .drawer.open { transform: translateX(0); }
+    .drawer-head {
+      padding: 18px 22px; border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between;
+      background: var(--navy); color: #fff;
+    }
+    .drawer-body { flex: 1; overflow-y: auto; padding: 20px 22px; }
+    .drawer-foot { padding: 18px 22px; border-top: 1px solid var(--border); background: var(--surface-alt); }
+    .cart-item {
+      display: flex; gap: 12px; padding: 12px; border-radius: var(--radius-md);
+      background: var(--surface-alt); margin-bottom: 10px; border: 1px solid var(--border);
+    }
+    .cart-item-img { width: 64px; height: 64px; border-radius: 10px; object-fit: cover; background: var(--navy); flex-shrink: 0; }
+    .qty-ctrl { display: inline-flex; align-items: center; gap: 8px; margin-top: 6px; }
+    .qty-btn {
+      width: 26px; height: 26px; border-radius: 50%; border: 1px solid var(--border);
+      padding: 0; line-height: 0;
+      display: inline-flex; align-items: center; justify-content: center;
+      background: #fff; color: var(--navy); cursor: pointer;
+      transition: background var(--transition), border-color var(--transition);
+    }
+    .qty-btn:hover { background: var(--surface-alt); border-color: var(--aqua); }
+    .qty-btn svg { display: block; width: 12px; height: 12px; }
+
+    .modal {
+      position: fixed;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -48%) scale(0.95);
+      width: min(640px, calc(100vw - 28px));
+      max-height: calc(100vh - 48px);
+      overflow-y: auto;
+      background: #fff;
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      z-index: 115;
+      opacity: 0; visibility: hidden;
+      transition: all 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+      border: 2px solid var(--sun-gold);
+    }
+    .modal.open { opacity: 1; visibility: visible; transform: translate(-50%, -50%) scale(1); }
+    .modal-head {
+      padding: 18px 22px; background: var(--navy); color: #fff;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .modal-body { padding: 22px; }
+    .close-x {
+      width: 34px; height: 34px; border-radius: 50%;
+      padding: 0; line-height: 0; flex-shrink: 0;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff; cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center;
+      transition: background var(--transition), border-color var(--transition), transform var(--transition);
+    }
+    .close-x svg { display: block; width: 15px; height: 15px; }
+    .close-x:hover { background: var(--sunset-coral); border-color: var(--sunset-coral); transform: rotate(90deg); }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      top: 90px;
+      left: 50%;
+      transform: translateX(-50%) translateY(-20px);
+      background: var(--navy);
+      color: #fff;
+      padding: 12px 22px;
+      border-radius: var(--radius-pill);
+      border: 2px solid var(--sun-gold);
+      box-shadow: var(--shadow-lg);
+      font-weight: 700;
+      font-size: 0.88rem;
+      z-index: 200;
+      opacity: 0; pointer-events: none;
+      transition: all 0.28s ease;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    /* Scroll reveal */
+    .reveal { opacity: 0; transform: translateY(22px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .reveal.in { opacity: 1; transform: translateY(0); }
+
+    /* Mobile Drawer Nav */
+    .mobile-nav {
+      display: none;
+      padding: 14px 20px 20px;
+      background: #fff;
+      border-top: 1px solid var(--border);
+      flex-direction: column;
+      gap: 6px;
+    }
+    .mobile-nav.open { display: flex; }
+    .mobile-nav a { padding: 10px 14px; border-radius: var(--radius-sm); font-weight: 800; color: var(--navy); }
+    .mobile-nav a:hover { background: var(--surface-alt); }
+
+    /* ---------- RESPONSIVE ---------- */
+    @media (max-width: 1120px) {
+      .nav-links { display: none; }
+      .mobile-menu-btn { display: inline-flex; }
+      .cards-grid.four { grid-template-columns: repeat(2, 1fr); }
+      .hero-content { grid-template-columns: 1fr; padding-top: 44px; }
+      .hero-side-card { justify-self: start; max-width: 100%; }
+      .quick-book { grid-template-columns: repeat(2, 1fr); }
+      .quick-book .qb-submit { grid-column: 1 / -1; }
+      .footer-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 860px) {
+      .cards-grid, .reviews-grid { grid-template-columns: repeat(2, 1fr); }
+      .school-panel, .event-banner, .locations-grid, .corp-grid { grid-template-columns: 1fr; }
+      .trust-grid { grid-template-columns: repeat(2, 1fr); }
+      .hotspot { display: none; }
+    }
+    @media (max-width: 580px) {
+      .cards-grid, .cards-grid.four, .reviews-grid, .form-row, .check-grid { grid-template-columns: 1fr; }
+      .quick-book { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .topbar-perk { display: none; }
+      .header-inner { height: 68px; }
+      .brand-name { font-size: 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- TOP CONTACT & PROMO BAR -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <a href="tel:+971527099797" class="topbar-link" title="Call Fun &amp; Fit Club Abu Dhabi">
+          <span>📞</span>
+          <span dir="ltr">+971 52 709 9797</span>
+        </a>
+        <a href="https://wa.me/971527099797?text=Hi%20Fun%20%26%20Fit%20Club!%20I%20would%20like%20to%20book%20a%20watersports%20session%20in%20Abu%20Dhabi." target="_blank" rel="noopener" class="topbar-link">
+          <span>💬</span>
+          <span data-i18n="top_wa">WhatsApp Instant Reply</span>
+        </a>
+        <a href="mailto:hich@kitesurf-uae.com" class="topbar-link">
+          <span>✉️</span>
+          <span>hich@kitesurf-uae.com</span>
+        </a>
+      </div>
+      <div class="topbar-right">
+        <span class="topbar-perk">
+          <span class="topbar-dot"></span>
+          <span data-i18n="top_perk">Book Online &amp; Get Free Beach Access · Daily 08:00–23:00</span>
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- UNIFIED HEADER (Merges funfitclub.ae + kitesurf-uae.com into One Brand) -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo" aria-label="Fun &amp; Fit Club Home">
+        <span class="brand-emblem">
+          <img
+            src="https://static.tildacdn.one/tild3331-6337-4337-a436-373630333934/kitesurf-uae.png"
+            alt="Fun &amp; Fit Club Logo"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+          />
+          <!-- Exact visual SVG fallback matching the real circular Fun Fit emblem -->
+          <svg style="display:none" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fun Fit Emblem">
+            <defs>
+              <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#FF9D14"/>
+                <stop offset="100%" stop-color="#F7CF41"/>
+              </linearGradient>
+              <clipPath id="circleClip"><circle cx="60" cy="60" r="58"/></clipPath>
+            </defs>
+            <g clip-path="url(#circleClip)">
+              <rect width="120" height="120" fill="url(#skyGrad)"/>
+              <path d="M0 78 Q35 60 65 76 T120 72 L120 120 L0 120 Z" fill="#1B75BC"/>
+              <path d="M8 94 Q28 52 52 68 Q34 68 28 96 Z" fill="#28D0CA"/>
+              <path d="M12 92 Q26 60 44 69 Q30 73 24 94 Z" fill="#FFFFFF" opacity="0.88"/>
+              <path d="M96 100 Q98 68 92 48" stroke="#172F3F" stroke-width="4" fill="none" stroke-linecap="round"/>
+              <path d="M92 48 Q78 40 72 48 M92 48 Q84 32 98 34 M92 48 Q106 38 112 50 M92 48 Q104 52 108 62 M92 48 Q79 52 75 60" stroke="#172F3F" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+              <path d="M44 92 L78 82" stroke="#172F3F" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="58" cy="59" r="5" fill="#172F3F"/>
+              <path d="M58 64 L54 78 L49 89 M56 76 L68 84 M56 68 L44 66 M58 68 L70 60" stroke="#172F3F" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              <text x="60" y="29" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="900" font-size="18" fill="#FFFFFF">Fun</text>
+              <text x="60" y="45" text-anchor="middle" font-family="Outfit, sans-serif" font-weight="900" font-size="18" fill="#FFFFFF">Fit</text>
+            </g>
+          </svg>
+        </span>
+        <span class="brand-wordmark">
+          <span class="brand-name">FUN FIT</span>
+          <span class="brand-sub" data-i18n="brand_sub">CLUB · ABU DHABI</span>
+        </span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#rentals" data-i18n="nav_rentals">Rentals</a></li>
+        <li><a href="#lessons" data-i18n="nav_lessons">Lessons</a></li>
+        <li><a href="#shop" data-i18n="nav_shop">Shop</a></li>
+        <li><a href="#events" data-i18n="nav_events">Events</a></li>
+        <li><a href="#corporate" data-i18n="nav_corporate">Corporate</a></li>
+        <li><a href="#locations" data-i18n="nav_locations">Locations</a></li>
+        <li><a href="#blog" data-i18n="nav_blog">Blog</a></li>
+        <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+      </ul>
+
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Language Switcher">
+          <button class="lang-btn active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="ar">عربي</button>
+        </div>
+        <button class="icon-btn" id="cartOpenBtn" aria-label="Open Booking Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+        <button class="btn btn-gold btn-sm" id="headerBookBtn" data-i18n="btn_book_now">Book Now</button>
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobileNav">
+      <a href="#rentals" data-i18n="nav_rentals">Rentals</a>
+      <a href="#lessons" data-i18n="nav_lessons">Lessons</a>
+      <a href="#shop" data-i18n="nav_shop">Shop</a>
+      <a href="#events" data-i18n="nav_events">Events</a>
+      <a href="#corporate" data-i18n="nav_corporate">Corporate</a>
+      <a href="#locations" data-i18n="nav_locations">Locations</a>
+      <a href="#blog" data-i18n="nav_blog">Blog</a>
+      <a href="#contact" data-i18n="nav_contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- INTERACTIVE HERO (Parallax, Water Ripple Canvas, Clickable Hotspots & Scene Switcher) -->
+  <section class="hero" id="home">
+    <div class="hero-bg-wrap" id="heroBgWrap">
+      <div class="hero-slide active" style="background-image:url('https://images.booqablecdn.com/assets/1edeaec8-20ff-47c7-8c6d-d04977217da8/cm6yxehld00ro357f6x3tk9g9(2).imagehero99b811d82764b3714b23d56292fa5661f4da51e1d1b24ea0683fa4e233575f05-b2b5030f87c0c2575b1c031120aa06512c305d11e09592faae7f239fefe8b1d4.png'), linear-gradient(135deg,#0B1F2E,#17676E);"></div>
+      <div class="hero-slide" style="background-image:url('https://optim.tildacdn.one/tild6636-3965-4436-b466-653438303436/-/format/webp/Paulino_OZONE_Edge_V.jpg.webp'), linear-gradient(135deg,#0B1F2E,#1B75BC);"></div>
+      <div class="hero-slide" style="background-image:url('https://images.booqablecdn.com/uploads/443f146cbded64d4bfc18c98a1e1fa96/photo/photo/158a91c8-4b93-49ca-b418-1a017e140585/1740854467-941361334722087-0061-9454/upload.jpeg'), linear-gradient(135deg,#0B1F2E,#17676E);"></div>
+      <div class="hero-slide" style="background-image:url('https://images.booqablecdn.com/uploads/443f146cbded64d4bfc18c98a1e1fa96/photo/photo/24bffd99-7bed-4ff5-9ea5-64cbff3b78d8/PHOTO-2026-11-03-11-47-28.jpeg'), linear-gradient(135deg,#0B1F2E,#17676E);"></div>
+    </div>
+    <div class="hero-overlay"></div>
+    <canvas id="heroCanvas" aria-hidden="true"></canvas>
+
+    <!-- Single Non-Overlapping Interactive Hotspot in Clear Center-Right Water Area -->
+    <div class="hero-hotspots" id="heroHotspots">
+      <div class="hotspot" style="top:44%; left:60%;" id="activeHotspot">
+        <button class="hotspot-pin" aria-label="View Featured Activity">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        </button>
+        <div class="hotspot-card" id="hotspotCard">
+          <div class="hotspot-card-tag" id="hsTag">Yas Bay · High Adrenaline</div>
+          <h4 id="hsTitle">JetSki Rental</h4>
+          <p id="hsDesc">Carve across turquoise Abu Dhabi waters with full safety gear &amp; briefing.</p>
+          <div class="hotspot-card-foot">
+            <span class="hotspot-price" id="hsPrice">AED 550</span>
+            <button class="btn btn-gold btn-sm" id="hsAddBtn" onclick="addToCart('jetski')">Add +</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container hero-content">
+      <div class="hero-left">
+        <div class="hero-badge-row">
+          <span class="hero-pill gold">⭐ 4.9 TripAdvisor · Abu Dhabi</span>
+          <span class="hero-pill aqua" data-i18n="hero_pill_unified">Rentals · School · Shop · Events</span>
+          <span class="hero-pill" data-i18n="hero_pill_loc">Yas Bay &amp; Hudayriyat Island</span>
+        </div>
+        <h1 class="hero-title" id="heroTitle">
+          MAKE <span class="accent">WAVES</span> WITH EPIC <span class="accent-aqua">RIDES</span>
+        </h1>
+        <p class="hero-desc" id="heroDesc" data-i18n="hero_desc">
+          Abu Dhabi's unified watersports hub — combining FunFit Club rentals and Kitesurf-UAE's IKO school &amp; pro shop under one brand. Instant booking in English &amp; Arabic.
+        </p>
+        <div class="hero-ctas">
+          <a href="#rentals" class="btn btn-gold" data-i18n="hero_cta_explore">Explore Activities →</a>
+          <a href="https://wa.me/971527099797?text=Hi%20Fun%20%26%20Fit%20Club!%20I%27d%20love%20to%20book%20a%20session%20at%20Yas%20Bay%20or%20Hudayriyat." target="_blank" rel="noopener" class="btn btn-wa">
+            <span>💬</span><span data-i18n="hero_cta_wa">Book on WhatsApp</span>
+          </a>
+          <a href="tel:+971527099797" class="btn btn-outline-light" dir="ltr">📞 +971 52 709 9797</a>
+        </div>
+        <div class="hero-hint">
+          <span class="hint-dot"></span>
+          <span data-i18n="hero_hint">Move cursor to ripple the water · Hover or click the golden + pin or switch scenes →</span>
+        </div>
+      </div>
+
+      <!-- Live Conditions & Interactive Hero Scene Switcher -->
+      <aside class="hero-side-card" aria-label="Interactive Hero Controls">
+        <div class="conditions-head">
+          <span class="conditions-title" data-i18n="cond_title">Live Water Conditions</span>
+        </div>
+        <div class="conditions-grid">
+          <div class="cond-box">
+            <div class="cond-label" data-i18n="cond_wind">Wind (Hudayriyat)</div>
+            <div class="cond-val" id="condWind">14 <small>kts NW</small></div>
+          </div>
+          <div class="cond-box">
+            <div class="cond-label" data-i18n="cond_water">Water Temp</div>
+            <div class="cond-val">26 <small>°C</small></div>
+          </div>
+          <div class="cond-box">
+            <div class="cond-label" data-i18n="cond_tide">Sea State</div>
+            <div class="cond-val" data-i18n="cond_calm">Light Chop</div>
+          </div>
+          <div class="cond-box">
+            <div class="cond-label" data-i18n="cond_access">Beach Access</div>
+            <div class="cond-val" style="color:var(--sun-gold)" data-i18n="cond_free">FREE ✓</div>
+          </div>
+        </div>
+        <div class="hero-switcher-vertical" id="sceneSwitcher">
+          <button class="scene-tab active" data-scene="0"><span>🚤 JetSki &amp; Boat Rides</span><span class="price-tag">AED 350+</span></button>
+          <button class="scene-tab" data-scene="1"><span>🪁 IKO Kitesurf School</span><span class="price-tag">AED 450+</span></button>
+          <button class="scene-tab" data-scene="2"><span>⚡ E-Foil &amp; Wing Foil</span><span class="price-tag">AED 450+</span></button>
+          <button class="scene-tab" data-scene="3"><span>🐾 SUP &amp; Trips with Dogs</span><span class="price-tag">AED 90+</span></button>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Instant Quick-Booking Bar -->
+    <div class="container hero-bottom">
+      <form class="quick-book" id="quickBookForm">
+        <div class="qb-field">
+          <label for="qbActivity" data-i18n="qb_activity">Choose Activity</label>
+          <select id="qbActivity">
+            <option value="sup">SUP Paddleboard — AED 90</option>
+            <option value="kayak">Kayak Rental — AED 90</option>
+            <option value="paddleboat">Paddleboat Rental — AED 90</option>
+            <option value="sup-pup">SUP With Pup — AED 150</option>
+            <option value="sailing">Sailing Session — AED 200</option>
+            <option value="boat-cruising">Boat Cruise · Mangroves — AED 350</option>
+            <option value="donut">Donut Ride — AED 350</option>
+            <option value="kitesurf-intro">KiteSurf Lesson — AED 450</option>
+            <option value="wing-foil">Wing Foil Lesson — AED 450</option>
+            <option value="wind-surf">Wind Surfing — AED 450</option>
+            <option value="jetski">JetSki Rental — AED 550</option>
+            <option value="efoil">E-Foil Rental — AED 650</option>
+            <option value="explore-ad">Abu Dhabi Cruise (3h) — AED 2,900</option>
+          </select>
+        </div>
+        <div class="qb-field">
+          <label for="qbLocation" data-i18n="qb_location">Location</label>
+          <select id="qbLocation">
+            <option value="Yas Bay Waterfront">Yas Bay Waterfront (Yas Island)</option>
+            <option value="Hudayriyat Island">Hudayriyat Island (Kite Beach)</option>
+            <option value="Al Raha Canal">Al Raha Canal → Yas Mangroves</option>
+          </select>
+        </div>
+        <div class="qb-field">
+          <label for="qbDate" data-i18n="qb_date">Preferred Date</label>
+          <input type="date" id="qbDate" />
+        </div>
+        <div class="qb-field">
+          <label for="qbGuests" data-i18n="qb_guests">Guests</label>
+          <select id="qbGuests">
+            <option value="1">1 Guest</option>
+            <option value="2" selected>2 Guests</option>
+            <option value="3">3 Guests</option>
+            <option value="4">4 Guests</option>
+            <option value="6">6+ Group</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-aqua qb-submit" data-i18n="qb_btn">Check &amp; Book →</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- TRUST & HIGHLIGHTS STRIP -->
+  <div class="trust-strip">
+    <div class="container trust-grid">
+      <div class="trust-item">
+        <div class="trust-icon">⚡</div>
+        <div>
+          <div class="trust-num" data-i18n="trust1_t">Instant 24/7 Replies</div>
+          <div class="trust-lbl" data-i18n="trust1_s">AI Assistant + WhatsApp in EN &amp; AR</div>
+        </div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">🏆</div>
+        <div>
+          <div class="trust-num" data-i18n="trust2_t">IKO Certified School</div>
+          <div class="trust-lbl" data-i18n="trust2_s">Kitesurf, Wing Foil, E-Foil &amp; SUP</div>
+        </div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">📍</div>
+        <div>
+          <div class="trust-num" data-i18n="trust3_t">3 Abu Dhabi Spots</div>
+          <div class="trust-lbl" data-i18n="trust3_s">Yas Bay · Hudayriyat · Al Raha</div>
+        </div>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">🌐</div>
+        <div>
+          <div class="trust-num" data-i18n="trust4_t">One Unified Hub</div>
+          <div class="trust-lbl">funfitclub.ae + kitesurf-uae.com</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RENTALS & EXPERIENCES CATALOG -->
+  <section class="block" id="rentals">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow aqua" data-i18n="rent_eyebrow">Rentals · Boat Trips · Camps · Dog Friendly</span>
+          <h2 class="sec-title" data-i18n="rent_title">Book Your Abu Dhabi Adventure</h2>
+          <p class="sec-desc" data-i18n="rent_desc">Every real experience from FunFit Club &amp; Kitesurf-UAE in one clean catalog — zero duplicate listings, real AED pricing, and free beach access when booking online.</p>
+        </div>
+        <button class="btn btn-outline" onclick="openCart()" id="viewCartSummaryBtn">🛒 <span data-i18n="view_cart">View Cart</span> (<span id="inlineCartCount">0</span>)</button>
+      </div>
+
+      <div class="filter-bar" id="rentalFilters">
+        <button class="chip active" data-filter="all" data-i18n="f_all">All Experiences (14)</button>
+        <button class="chip" data-filter="water" data-i18n="f_water">Boards &amp; Paddle</button>
+        <button class="chip" data-filter="adrenaline" data-i18n="f_adren">High Adrenaline</button>
+        <button class="chip" data-filter="boats" data-i18n="f_boats">Boats &amp; Tours</button>
+        <button class="chip" data-filter="dogs" data-i18n="f_dogs">🐾 Trips with Dogs</button>
+        <button class="chip" data-filter="camps" data-i18n="f_camps">Kids &amp; Camps</button>
+      </div>
+
+      <div class="cards-grid" id="rentalsGrid"></div>
+    </div>
+  </section>
+
+  <!-- SCHOOL & LESSONS COMPARATOR (From kitesurf-uae.com/kitesurf-paddleboard-school) -->
+  <section class="block alt" id="lessons">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow" data-i18n="sch_eyebrow">Kitesurf-UAE School · Now Integrated</span>
+          <h2 class="sec-title" data-i18n="sch_title">Lessons, Courses &amp; Gift Vouchers</h2>
+          <p class="sec-desc" data-i18n="sch_desc">Switch between sports to compare private, semi-private, and group pricing — all equipment, safety vests, and licensed instructors included.</p>
+        </div>
+      </div>
+
+      <div class="school-tabs" id="schoolTabs">
+        <button class="school-tab active" data-sport="kitesurf">🪁 Kitesurf (IKO 7h)</button>
+        <button class="school-tab" data-sport="wingsurf">🪂 Wing Surfing</button>
+        <button class="school-tab" data-sport="efoil">⚡ E-Foil</button>
+        <button class="school-tab" data-sport="sup">🏄 SUP School</button>
+        <button class="school-tab" data-sport="vouchers">🎁 Gift Vouchers</button>
+      </div>
+
+      <div class="school-panel reveal" id="schoolPanel"></div>
+    </div>
+  </section>
+
+  <!-- UPCOMING EVENT SPOTLIGHT (Phase 1 Growth Plan Feature!) -->
+  <section class="block" id="events">
+    <div class="container">
+      <div class="event-banner reveal">
+        <div class="event-content">
+          <span class="hero-pill gold" style="margin-bottom:14px;">🔥 <span data-i18n="ev_pill">Featured Event · Limited Spots</span></span>
+          <h2 class="sec-title" style="color:#fff; margin-bottom:10px;" data-i18n="ev_title">Abu Dhabi Sunset Watersports Weekend</h2>
+          <p style="color:rgba(255,255,255,0.86); font-size:0.98rem; max-width:520px;" data-i18n="ev_desc">
+            Join Fun &amp; Fit Club at Yas Bay &amp; Hudayriyat Island for guided sunset SUP sessions, Wing Foil &amp; E-Foil demos, dog-friendly morning paddles, beach volleyball, and exclusive on-site gear discounts!
+          </p>
+          <div class="countdown" id="eventCountdown">
+            <div class="cd-box"><div class="cd-num" id="cdDays">08</div><div class="cd-lbl">Days</div></div>
+            <div class="cd-box"><div class="cd-num" id="cdHours">14</div><div class="cd-lbl">Hours</div></div>
+            <div class="cd-box"><div class="cd-num" id="cdMins">32</div><div class="cd-lbl">Mins</div></div>
+            <div class="cd-box"><div class="cd-num" id="cdSecs">45</div><div class="cd-lbl">Secs</div></div>
+          </div>
+          <div class="event-ctas">
+            <a href="https://wa.me/971527099797?text=Hi!%20I%20want%20to%20RSVP%20for%20the%20Abu%20Dhabi%20Sunset%20Watersports%20Weekend%20event!" target="_blank" rel="noopener" class="btn btn-wa">💬 <span data-i18n="ev_wa">Book Event on WhatsApp</span></a>
+            <button class="btn btn-gold" onclick="openQrModal()">📱 <span data-i18n="ev_qr">Venue QR Code</span></button>
+            <button class="btn btn-outline-light" onclick="addToCart('event-pass')" data-i18n="ev_pass">Reserve Pass — AED 199</button>
+          </div>
+        </div>
+        <div class="event-visual">
+          <img src="https://static.tildacdn.one/tild3566-6134-4635-a261-646238376434/corporate1.jpeg" alt="Fun &amp; Fit Club Watersports Event" onerror="this.src='https://images.booqablecdn.com/uploads/443f146cbded64d4bfc18c98a1e1fa96/photo/photo/b4e63a11-096e-4bc1-b55e-fb4b7f1de75d/tempImageOBc8l3.jpeg';" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EQUIPMENT SHOP (Fixes "Nothing found" empty store on kitesurf-uae.com!) -->
+  <section class="block sand" id="shop">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow" data-i18n="shop_eyebrow">Pro Gear Shop · Kites, Boards, Wings &amp; Aztron Accessories</span>
+          <h2 class="sec-title" data-i18n="shop_title">Shop Watersports Equipment</h2>
+          <p class="sec-desc" data-i18n="shop_desc">Explore Aztron SUP boards, kites, wings, bars &amp; beach accessories. Filter gear and add straight to your cart for Yas Bay pickup or UAE delivery.</p>
+        </div>
+      </div>
+      <div class="filter-bar" id="shopFilters">
+        <button class="chip active" data-shop="all">All Gear</button>
+        <button class="chip" data-shop="sup">SUP Boards</button>
+        <button class="chip" data-shop="kites">Kites &amp; Wings</button>
+        <button class="chip" data-shop="accessories">Accessories &amp; Apparel</button>
+      </div>
+      <div class="cards-grid four" id="shopGrid"></div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE ABU DHABI LOCATIONS EXPLORER -->
+  <section class="block" id="locations">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow aqua" data-i18n="loc_eyebrow">Local SEO &amp; Google Maps Ready</span>
+          <h2 class="sec-title" data-i18n="loc_title">Our Abu Dhabi Locations</h2>
+          <p class="sec-desc" data-i18n="loc_desc">Click any pin on the interactive coastline map to view hours, available sports, live wind guidance, and instant directions.</p>
+        </div>
+      </div>
+
+      <div class="locations-grid reveal">
+        <div class="map-stage" aria-label="Interactive Abu Dhabi Coastline Map">
+          <svg class="map-svg" viewBox="0 0 600 400" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0 300 Q120 260 220 295 T440 245 T600 220 L600 400 L0 400 Z" fill="rgba(247,207,65,0.18)"/>
+            <path d="M0 320 Q160 285 280 315 T600 260 L600 400 L0 400 Z" fill="rgba(255,255,255,0.08)"/>
+            <ellipse cx="145" cy="215" rx="68" ry="30" fill="rgba(247,207,65,0.2)" stroke="rgba(247,207,65,0.45)" stroke-width="1.5"/>
+            <ellipse cx="425" cy="148" rx="90" ry="38" fill="rgba(247,207,65,0.2)" stroke="rgba(247,207,65,0.45)" stroke-width="1.5"/>
+            <path d="M210 218 Q300 205 370 175" stroke="rgba(40,208,202,0.55)" stroke-width="2" stroke-dasharray="6 6" fill="none"/>
+            <path d="M455 182 Q475 215 485 248" stroke="rgba(247,207,65,0.55)" stroke-width="2" stroke-dasharray="5 5" fill="none"/>
+            <text x="28" y="365" fill="rgba(255,255,255,0.5)" font-size="11" font-family="Outfit,sans-serif" font-weight="700" letter-spacing="2">ARABIAN GULF · ABU DHABI COASTLINE</text>
+          </svg>
+          <div style="position:relative; z-index:3;">
+            <span class="hero-pill gold">🗺️ Interactive Spot Selector</span>
+          </div>
+          <button class="map-pin" data-loc="hudayriyat" style="left:25%; top:56%;">
+            <span class="map-pin-label">Hudayriyat Island</span>
+            <span class="map-pin-dot"></span>
+          </button>
+          <button class="map-pin active" data-loc="yasbay" style="left:70%; top:39%;">
+            <span class="map-pin-label">Yas Bay Waterfront</span>
+            <span class="map-pin-dot"></span>
+          </button>
+          <button class="map-pin" data-loc="alraha" style="left:79%; top:65%;">
+            <span class="map-pin-label">Al Raha Mangroves</span>
+            <span class="map-pin-dot"></span>
+          </button>
+          <div style="position:relative; z-index:3; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+            <span style="font-size:0.8rem; opacity:0.82;">🕒 Daily: 08:00 AM – 11:00 PM</span>
+            <span style="font-size:0.8rem; color:var(--sun-gold); font-weight:800;">Click a pin to switch spot</span>
+          </div>
+        </div>
+
+        <div class="loc-detail-card" id="locDetailCard"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CORPORATE EVENTS & TEAM BUILDING QUOTE BUILDER (Phase 3 Automation!) -->
+  <section class="block dark" id="corporate">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow gold" data-i18n="corp_eyebrow">Groups of 10–100 · Instant Draft Quote</span>
+          <h2 class="sec-title" data-i18n="corp_title">Corporate Events &amp; Team Building</h2>
+          <p class="sec-desc" data-i18n="corp_desc">Build your custom Abu Dhabi watersports day — get an instant estimated package and send the ready draft straight to our team on WhatsApp or email.</p>
+        </div>
+      </div>
+
+      <div class="corp-grid reveal">
+        <div class="corp-form">
+          <div class="form-row">
+            <div class="f-group">
+              <label for="corpCompany">Company / Organization</label>
+              <input type="text" id="corpCompany" placeholder="e.g. Your Company LLC" />
+            </div>
+            <div class="f-group">
+              <label for="corpDate">Preferred Event Date</label>
+              <input type="date" id="corpDate" />
+            </div>
+          </div>
+          <div class="range-wrap">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
+              <label for="corpGuests" style="font-size:0.85rem; font-weight:700;">Group Size</label>
+              <span style="font-family:var(--font-display); font-weight:900; font-size:1.3rem; color:var(--sun-gold);"><span id="corpGuestsVal">25</span> Guests</span>
+            </div>
+            <input type="range" id="corpGuests" min="10" max="100" step="5" value="25" />
+          </div>
+          <div class="f-group" style="margin-bottom:14px;">
+            <label for="corpLoc">Preferred Venue</label>
+            <select id="corpLoc">
+              <option value="Yas Bay Waterfront">Yas Bay Waterfront (Restaurants &amp; Beach Club)</option>
+              <option value="Hudayriyat Island">Hudayriyat Island (Wide Open Kite Beach)</option>
+              <option value="Yacht &amp; Mangrove Charter">Private Yacht &amp; Mangrove Charter</option>
+            </select>
+          </div>
+          <div class="f-group">
+            <label>Select Activities to Include</label>
+            <div class="check-grid" id="corpActivities">
+              <label class="check-pill checked"><input type="checkbox" value="SUP Relay" data-price="90" checked />🏄 SUP Racing</label>
+              <label class="check-pill checked"><input type="checkbox" value="Kayaking" data-price="75" checked />🛶 Kayaking</label>
+              <label class="check-pill"><input type="checkbox" value="Beach Volleyball" data-price="45" />🏐 Beach Volleyball</label>
+              <label class="check-pill"><input type="checkbox" value="Kitesurf Taster" data-price="220" />🪁 Kitesurf Taster</label>
+              <label class="check-pill"><input type="checkbox" value="Sailing" data-price="140" />⛵ Sailing Challenge</label>
+              <label class="check-pill"><input type="checkbox" value="Yacht Charter" data-price="190" />🛥️ Yacht Add-On</label>
+            </div>
+          </div>
+        </div>
+
+        <aside class="corp-summary">
+          <span class="eyebrow aqua" style="margin-bottom:4px;">Instant Estimate</span>
+          <h3 style="font-family:var(--font-display); font-size:1.35rem; font-weight:900;">Your Corporate Day</h3>
+          <div class="quote-total" id="corpTotal">AED 4,125</div>
+          <div style="font-size:0.78rem; color:var(--muted); margin-bottom:14px;">Base package starts at AED 1,900 · Final quote confirmed by our events manager.</div>
+          <div id="corpBreakdown"></div>
+          <div style="display:flex; flex-direction:column; gap:9px; margin-top:18px;">
+            <button class="btn btn-wa" id="corpWaBtn">💬 Send Quote Draft on WhatsApp</button>
+            <button class="btn btn-navy" id="corpEmailBtn">✉️ Email Quote to hich@kitesurf-uae.com</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS & BLOG GUIDES -->
+  <section class="block alt" id="blog">
+    <div class="container">
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow" data-i18n="rev_eyebrow">TripAdvisor Verified · Community Voices</span>
+          <h2 class="sec-title" data-i18n="rev_title">Loved by Residents, Tourists &amp; Pup Parents</h2>
+        </div>
+        <a href="https://www.tripadvisor.com/Attraction_Review-g294013-d13992930-Reviews-Kitesurf_by_Fun_Fit_Club-Abu_Dhabi_Emirate_of_Abu_Dhabi.html" target="_blank" rel="noopener" class="btn btn-outline btn-sm">TripAdvisor Reviews ↗</a>
+      </div>
+
+      <div class="reviews-grid reveal" style="margin-bottom:64px;">
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-quote">"Amazing kitesurf coaching at Hudayriyat! The team made my first water start effortless and the equipment felt brand new. Best vibes in Abu Dhabi."</p>
+          <div class="review-author"><span>Marc D. · Kitesurf Course</span><span>TripAdvisor</span></div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-quote">"Took our golden retriever for SUP with Pup at Yas Bay! Calm morning water, dog life vest included, and super friendly instructors who even took photos."</p>
+          <div class="review-author"><span>Layla &amp; Coco · SUP with Pup</span><span>Google Review</span></div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p class="review-quote">"Organized a 40-person corporate team-building day with kayaking, SUP relays and a mangrove cruise. Seamless from quote to sunset."</p>
+          <div class="review-author"><span>Omar K. · Corporate Event</span><span>Yas Bay</span></div>
+        </div>
+      </div>
+
+      <div class="sec-head reveal">
+        <div>
+          <span class="eyebrow aqua">Guides &amp; Tips · Local SEO Blog</span>
+          <h2 class="sec-title">Fun &amp; Fit Journal</h2>
+        </div>
+      </div>
+      <div class="cards-grid reveal" id="blogGrid"></div>
+    </div>
+  </section>
+
+  <!-- FAQ ACCORDION -->
+  <section class="block" id="faq">
+    <div class="container">
+      <div class="sec-head reveal" style="justify-content:center; text-align:center;">
+        <div>
+          <span class="eyebrow">Clear Answers · Zero Filler</span>
+          <h2 class="sec-title">Frequently Asked Questions</h2>
+        </div>
+      </div>
+      <div class="faq-list reveal" id="faqList"></div>
+    </div>
+  </section>
+
+  <!-- UNIFIED FOOTER WITH REAL PHONE, EMAIL, SOCIALS & BOTH DOMAINS -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-logo" style="margin-bottom:14px;">
+            <span class="brand-emblem">
+              <img src="https://static.tildacdn.one/tild3331-6337-4337-a436-373630333934/kitesurf-uae.png" alt="Fun Fit Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+              <svg style="display:none" viewBox="0 0 120 120"><circle cx="60" cy="60" r="58" fill="#FF9D14"/><text x="60" y="66" text-anchor="middle" font-family="Outfit,sans-serif" font-weight="900" font-size="22" fill="#fff">FunFit</text></svg>
+            </span>
+            <span class="brand-wordmark">
+              <span class="brand-name">FUN FIT</span>
+              <span class="brand-sub" style="color:var(--aqua);">CLUB · ABU DHABI</span>
+            </span>
+          </div>
+          <p style="font-size:0.88rem; max-width:340px; color:rgba(255,255,255,0.74);">
+            One unified Abu Dhabi watersports brand bringing together rentals at <strong>funfitclub.ae</strong> and IKO school &amp; pro shop at <strong>kitesurf-uae.com</strong>.
+          </p>
+          <div class="social-row">
+            <a class="social-btn" href="https://www.instagram.com/fun.fitclub/" target="_blank" rel="noopener" title="Instagram">IG</a>
+            <a class="social-btn" href="https://www.tiktok.com/@fun.fitclub" target="_blank" rel="noopener" title="TikTok">TT</a>
+            <a class="social-btn" href="https://www.facebook.com/FunFitUae" target="_blank" rel="noopener" title="Facebook">FB</a>
+            <a class="social-btn" href="https://www.youtube.com/channel/UCEZGU4ikyK5rhYLcENbLQAQ" target="_blank" rel="noopener" title="YouTube">YT</a>
+            <a class="social-btn" href="https://www.tripadvisor.com/Attraction_Review-g294013-d13992930-Reviews-Kitesurf_by_Fun_Fit_Club-Abu_Dhabi_Emirate_of_Abu_Dhabi.html" target="_blank" rel="noopener" title="TripAdvisor">TA</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-title">Explore</div>
+          <ul class="footer-links">
+            <li><a href="#rentals">Rentals &amp; Boat Cruises</a></li>
+            <li><a href="#lessons">Kitesurf &amp; Wing School</a></li>
+            <li><a href="#shop">Equipment Shop</a></li>
+            <li><a href="#events">Events &amp; Trips with Dogs</a></li>
+            <li><a href="#corporate">Corporate Events</a></li>
+            <li><a href="#blog">Blog &amp; Guides</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Official Websites</div>
+          <ul class="footer-links">
+            <li><a href="https://funfitclub.ae/" target="_blank" rel="noopener">funfitclub.ae ↗</a></li>
+            <li><a href="https://kitesurf-uae.com/" target="_blank" rel="noopener">kitesurf-uae.com ↗</a></li>
+            <li><a href="https://kitesurf-uae.com/kitesurf-paddleboard-school" target="_blank" rel="noopener">School Page ↗</a></li>
+            <li><a href="https://kitesurf-uae.com/corporate-event-team-building-abu-dhabi" target="_blank" rel="noopener">Corporate Events ↗</a></li>
+            <li><a href="#faq">FAQ &amp; Weather Policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">Contact &amp; Hours</div>
+          <ul class="footer-links">
+            <li><a href="tel:+971527099797" dir="ltr">📞 +971 52 709 9797</a></li>
+            <li><a href="https://wa.me/971527099797" target="_blank" rel="noopener">💬 WhatsApp Chat</a></li>
+            <li><a href="mailto:hich@kitesurf-uae.com">✉️ hich@kitesurf-uae.com</a></li>
+            <li>📍 Yas Bay Waterfront, Yas Island, Abu Dhabi</li>
+            <li>📍 Hudayriyat Island, Abu Dhabi</li>
+            <li>🕒 Daily: 08:00 AM – 11:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Fun &amp; Fit Club Abu Dhabi · All rights reserved</span>
+        <span>Yas Bay Waterfront &amp; Hudayriyat Island · funfitclub.ae &amp; kitesurf-uae.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING AI ASSISTANT + WHATSAPP (Right) -->
+  <div class="fab-stack">
+    <a class="wa-fab" href="https://wa.me/971527099797?text=Hi%20Fun%20%26%20Fit%20Club!%20I%20have%20a%20question%20about%20lessons%20or%20rentals." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" title="WhatsApp +971 52 709 9797">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .1 5.37.1 11.96c0 2.11.55 4.17 1.6 5.99L0 24l6.23-1.63a11.92 11.92 0 0 0 5.83 1.49h.01c6.59 0 11.96-5.37 11.96-11.96 0-3.2-1.24-6.2-3.51-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.7.97.99-3.61-.23-.37a9.84 9.84 0 0 1-1.51-5.24c0-5.44 4.43-9.87 9.88-9.87 2.64 0 5.12 1.03 6.98 2.9a9.81 9.81 0 0 1 2.89 6.98c0 5.45-4.43 9.83-9.9 9.83zm5.42-7.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.08c.15.2 2.09 3.19 5.06 4.47.71.3 1.26.49 1.69.62.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/></svg>
+    </a>
+    <button class="ai-fab" id="aiToggleBtn">
+      <span>🤖</span>
+      <span data-i18n="ai_fab">Ask AI Assistant · EN/AR</span>
+    </button>
+  </div>
+
+  <!-- 24/7 BILINGUAL AI ASSISTANT WINDOW (Phase 2 Growth Plan!) -->
+  <div class="chat-window" id="chatWindow" role="dialog" aria-label="Fun &amp; Fit AI Assistant">
+    <div class="chat-head">
+      <div>
+        <div style="font-family:var(--font-display); font-weight:900; font-size:1rem;">Fun &amp; Fit AI Assistant</div>
+        <div style="font-size:0.72rem; color:#7CFFB2;">● Online 24/7 · English &amp; العربية</div>
+      </div>
+      <button class="close-x" id="chatCloseBtn" aria-label="Close Chat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="chat-body" id="chatBody"></div>
+    <div class="chat-chips">
+      <button class="chat-chip" data-ask="What are the prices?">Prices</button>
+      <button class="chat-chip" data-ask="Where are you located?">Locations</button>
+      <button class="chat-chip" data-ask="Can I bring my dog?">SUP with Pup</button>
+      <button class="chat-chip" data-ask="What is your weather policy?">Weather Policy</button>
+      <button class="chat-chip" data-ask="مرحبا، كم سعر الكايت سيرف؟">عربي</button>
+    </div>
+    <form class="chat-input-row" id="chatForm">
+      <input type="text" id="chatInput" placeholder="Ask in English or Arabic..." autocomplete="off" />
+      <button type="submit" class="btn btn-gold btn-sm">Send</button>
+    </form>
+  </div>
+
+  <!-- BACKDROP -->
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- BOOKING & CART DRAWER -->
+  <aside class="drawer" id="cartDrawer" aria-label="Booking Cart">
+    <div class="drawer-head">
+      <div>
+        <h3 style="font-family:var(--font-display); font-weight:900;">Your Booking Cart</h3>
+        <div style="font-size:0.74rem; color:var(--sun-gold);">Free beach access included ✓</div>
+      </div>
+      <button class="close-x" onclick="closeAllOverlays()" aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="drawer-body" id="cartItems"></div>
+    <div class="drawer-foot">
+      <div style="display:flex; justify-content:space-between; font-weight:800; font-size:1.1rem; margin-bottom:12px;">
+        <span>Total (AED)</span>
+        <span id="cartTotal">AED 0</span>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:8px;">
+        <button class="btn btn-wa" id="checkoutWaBtn">💬 Confirm &amp; Send on WhatsApp</button>
+        <button class="btn btn-gold" id="checkoutDemoBtn">💳 Demo Online Payment</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- GENERIC MODAL (Blog Reader / QR Code / Audit Fixes) -->
+  <div class="modal" id="mainModal" role="dialog" aria-modal="true">
+    <div class="modal-head">
+      <h3 id="modalTitle" style="font-family:var(--font-display); font-weight:900;">Details</h3>
+      <button class="close-x" onclick="closeAllOverlays()" aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg>
+      </button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    /* ============================================================
+       DATA — Real verified content from funfitclub.ae & kitesurf-uae.com
+       ============================================================ */
+    const HERO_SCENES = [
+      {
+        title: 'MAKE <span class="accent">WAVES</span> WITH EPIC <span class="accent-aqua">RIDES</span>',
+        desc: 'JetSki thrills, boat cruises to Yas Beach Mangroves, kayaking, and stand-up paddleboarding — all from Yas Bay & Hudayriyat Island.',
+        wind: '11 <small>kts NW</small>',
+        hs: { tag: 'Yas Bay · High Adrenaline', title: 'JetSki Rental', desc: 'Carve across turquoise Abu Dhabi waters with full safety gear & briefing.', price: 'AED 550', id: 'jetski' }
+      },
+      {
+        title: 'FLY ACROSS <span class="accent-aqua">HUDAYRIYAT</span> WITH <span class="accent">IKO PROS</span>',
+        desc: 'Complete 3-level Kitesurf courses (7h coaching + full gear + license) from Abu Dhabi’s premier watersports school.',
+        wind: '16 <small>kts NW</small>',
+        hs: { tag: 'Hudayriyat · IKO Certified', title: 'Kitesurf Lessons', desc: 'From first beach flight to riding upwind. All kites, bars & harnesses included.', price: 'From AED 450', id: 'kitesurf-intro' }
+      },
+      {
+        title: 'GLIDE ABOVE WATER ON <span class="accent">E-FOIL</span> &amp; <span class="accent-aqua">WING</span>',
+        desc: 'Experience electric hydrofoiling and wing surfing lessons with certified coaches and the latest boards.',
+        wind: '14 <small>kts NW</small>',
+        hs: { tag: 'Yas Bay · No Wind Needed', title: 'E-Foil Electric Board', desc: 'Soar silently above the bay with full protective gear & remote control.', price: 'AED 650', id: 'efoil' }
+      },
+      {
+        title: 'PADDLE WITH YOUR <span class="accent">PUP</span> AT <span class="accent-aqua">YAS BAY</span>',
+        desc: 'Calm morning waters, dog-friendly stable paddleboards, and safety life vests for both you and your furry friend.',
+        wind: '8 <small>kts Calm</small>',
+        hs: { tag: 'Yas Bay & Al Raha · Dog Friendly', title: 'SUP With Pup 🐾', desc: 'Paddle Abu Dhabi’s calm waters with your furry best friend! Life vests included.', price: 'AED 150', id: 'sup-pup' }
+      }
+    ];
+
+    const RENTALS = [
+      {
+        id: 'sup', cat: 'water', badge: 'Most Popular', badgeCls: 'aqua',
+        title: 'SUP (Stand-Up Paddleboard)', loc: 'Yas Bay · Hudayriyat', duration: '1 Hour', level: 'Beginner',
+        price: 90, img: 'https://images.booqablecdn.com/uploads/443f146cbded64d4bfc18c98a1e1fa96/photo/photo/15018958-b839-48a9-9af2-ee52ef5b1d0e/1740990268-319381381054893-0010-5519/upload.jpeg',
+        desc: 'Board, paddle, leash & life vest included. Calm scenic routes for solo riders, couples, and families.'
+      },
+      {
+        id: 'kayak', cat: 'water', badge: '', badgeCls: '',
+        title: 'Kayak Rental', loc: 'Yas Bay · Hudayriyat', duration: '1 Hour', level: 'All Ages',
+        price: 90, img: 'https://images.booqablecdn.com/uploads/443f146cbded64d4bfc18c98a1e1fa96/photo/photo/74250beb-c5a0-40a9-b5da-622d120615eb/IMG_3561.jpeg',
+        desc: 'Single & tandem kayaks ready at the shoreline. Ideal for exploring Abu Dhabi’s turquoise bays.'
+      },
+      {
+        id: 'paddleboat', cat: 'water', badge: 'Family Fun', badgeCls: '',
+        title: 'Paddleboat', loc: 'Yas Bay Waterfront', duration: '1 Hour', level: 'Family Fun',
+        price: 90, img: 'https://images.booqablecdn.com/uploads/443f146cbded64d4bfc18c98a1e1fa96/photo/photo/828b8a53-1338-49df-9641-11f942162a6c/1740990772-226866956606137-0015-7832/upload.jpeg',
+        desc: 'Easy pedal-powered fun for families, couples, and kids along Yas Bay’s calm waterfront.'
+      },
+      {
+        id: 'sup-pup', cat: 'dogs', badge: '🐾 Dog Friendly', badgeCls: 'coral',
+        title: 'SUP With Pup', loc: 'Yas Bay · Al Raha', duration: '1 Hour', level: 'Pet Friendly',
+        price: 150, img: 'https://images.booqablecdn.com/uploads/443f146cbded64d4bfc18c98a1e1fa96/photo/photo/24bffd99-7bed-4ff5-9ea5-64cbff3b78d8/PHOTO-2026-11-03-11-47-28.jpeg',
+        desc: 'Dedicated Trips with Dogs experience! Stable wide paddleboard & safety vests for you and your dog.'
+      },
+      {
+        id: 'sailing', cat: 'water', badge: '', badgeCls: '',
+        title: 'Sailing Experience', loc: 'Yas Bay Waterfront', duration: '1 Hour', level: 'Guided',
+        price: 200, img: 'https://images.booqablecdn.com/uploads/443f146cbded64d4bfc18c98a1e1fa96/photo/photo/f613df9e-bdf6-465c-bf40-683083a2f330/1740989210-134011776170160-0001-4306/upload.jpeg',
+        desc: 'Catch the coastal breeze on a sleek dinghy or catamaran with coaching support available.'
+      },
+      {
+        id: 'jetski', cat: 'adrenaline', badge: 'Top Thrill', badgeCls: 'coral',
+        title: 'JetSki Rental', loc: 'Yas Bay Waterfront', duration: '30–60 Min', level: '18+ / Guided',
+        price: 550, img: 'https://images.booqablecdn.com/uploads/443f146cbded64d4bfc18c98a1e1fa96/photo/photo/5bae5253-31a1-42c7-9a8b-08958528dc5b/1740855433-276792460007945-0080-0934/upload.webp',
+        desc: 'High-speed guided JetSki rides past iconic Yas Island vistas with safety briefing & vests.'
+      },
+      {
+        id: 'efoil', cat: 'adrenaline', badge: 'Trending', badgeCls: 'aqua',
+        title: 'E-Foil Electric Surfboard', loc: 'Yas Bay · Hudayriyat', duration: '1 Hour', level: 'All Levels',
+        price: 650, img: 'https://images.booqablecdn.com/uploads/443f146cbded64d4bfc18c98a1e1fa96/photo/photo/158a91c8-4b93-49ca-b418-1a017e140585/1740854467-941361334722087-0061-9454/upload.jpeg',
+        desc: 'No wind needed — soar silently above the water on an electric hydrofoil board.'
+      },
+      {
+        id: 'donut', cat: 'adrenaline', badge: 'Group Laughs', badgeCls: '',
+        title: 'Donut Ride', loc: 'Yas Bay Waterfront', duration: 'Session', level: 'Friends & Family',
+        price: 350, img: 'https://images.booqablecdn.com/uploads/443f146cbded64d4bfc18c98a1e1fa96/photo/photo/69154033-e900-41dd-a640-a1cdab4a0eae/IMG_2856.jpeg',
+        desc: 'Hold on tight as our speedboat pulls you over gentle wakes for unforgettable splashes!'
+      },
+      {
+        id: 'boat-cruising', cat: 'boats', badge: 'Scenic', badgeCls: 'aqua',
+        title: 'Boat Cruising · Island Experience', loc: 'Al Raha → Yas Mangroves', duration: '1 Hour', level: 'Private / Group',
+        price: 350, img: 'https://images.booqablecdn.com/uploads/443f146cbded64d4bfc18c98a1e1fa96/photo/photo/6b6d5a67-ed79-447c-a02d-8396846a1776/IMG_2858.jpeg',
+        desc: 'Cruise calmly from Al Raha Canal to Yas Beach Mangroves — perfect for golden hour photos.'
+      },
+      {
+        id: 'explore-ad', cat: 'boats', badge: 'Signature Tour', badgeCls: '',
+        title: 'Explore Abu Dhabi Cruise', loc: 'Yas Bay Departure', duration: '3 Hours', level: 'Sightseeing',
+        price: 2900, img: 'https://images.booqablecdn.com/uploads/443f146cbded64d4bfc18c98a1e1fa96/photo/photo/acda4f03-7743-4612-8f4d-3a2c92f7991c/upload.jpeg',
+        desc: '3-hour landmark boat cruise featuring views of Sheikh Zayed Grand Mosque, Emirates Palace & Etihad Towers.'
+      },
+      {
+        id: 'kitesurf-intro', cat: 'adrenaline', badge: 'IKO Pro', badgeCls: '',
+        title: 'KiteSurf Lesson', loc: 'Hudayriyat Island', duration: 'Intro', level: 'Beginner–Pro',
+        price: 450, img: 'https://images.booqablecdn.com/uploads/443f146cbded64d4bfc18c98a1e1fa96/photo/photo/a125eacc-2ad8-488d-82fd-adfdff3cfd8f/1740820456-862833255390180-0266-0641/upload.jpeg',
+        desc: 'Certified kitesurfing coaching with complete kite, bar, harness & safety radio setup.'
+      },
+      {
+        id: 'wing-foil', cat: 'adrenaline', badge: '', badgeCls: '',
+        title: 'Wing Foil Lesson', loc: 'Hudayriyat Island', duration: 'Intro', level: 'Beginner–Int.',
+        price: 450, img: 'https://images.booqablecdn.com/uploads/443f146cbded64d4bfc18c98a1e1fa96/photo/photo/1b0a131f-4790-4623-a52c-a1a4cb193ace/1740856123-405115691690926-0068-6190/upload.png',
+        desc: 'The fastest-growing windsport in the UAE — learn balance, wing control & smooth foiling.'
+      },
+      {
+        id: 'wind-surf', cat: 'water', badge: '', badgeCls: '',
+        title: 'Wind Surfing Lesson', loc: 'Hudayriyat · Yas Bay', duration: 'Session', level: 'All Levels',
+        price: 450, img: 'https://images.booqablecdn.com/uploads/443f146cbded64d4bfc18c98a1e1fa96/photo/photo/63d9094c-fa9f-4ad4-ab44-a2c3f3ee72da/1740856930-270446410071213-0085-4106/upload.jpeg',
+        desc: 'Classic Abu Dhabi windsurfing lessons with wide stable beginner rigs and friendly instructors.'
+      },
+      {
+        id: 'winter-camp', cat: 'camps', badge: 'Kids Camp', badgeCls: 'aqua',
+        title: 'Winter Camp · Swimming & Water', loc: 'Yas Bay Waterfront', duration: 'Camp Pass', level: 'Kids',
+        price: 350, img: 'https://images.booqablecdn.com/uploads/443f146cbded64d4bfc18c98a1e1fa96/photo/photo/855c15f1-01ce-48c8-9100-224ead373454/IMG_8681.jpeg',
+        desc: 'Fun outdoor watersports & swimming progression camp for kids in safe shallow waters. (Summer Camp also available from AED 149.)'
+      }
+    ];
+
+    const SCHOOL_DATA = {
+      kitesurf: {
+        title: 'Kitesurf Course (IKO Standard)',
+        subtitle: '3 progressive levels · 7 hours coaching + full gear + IKO license',
+        img: 'https://static.tildacdn.one/tild3262-6539-4138-b465-613363343936/2A76CE6C-D394-46B3-A.jpeg',
+        note: 'Includes kites, board, control bar, harness, helmet, impact vest & safety boat support.',
+        tiers: [
+          { id: 'ks-1', name: '1-on-1 Private Coach', sub: 'Fastest progression · 7h total', price: 2600 },
+          { id: 'ks-2', name: '1 Coach : 2 Students', sub: 'Ideal for couples & friends', price: 4200 },
+          { id: 'ks-3', name: '1 Coach : 3 Students', sub: 'Small semi-private group', price: 5000 },
+          { id: 'ks-4', name: '1 Coach : 4 Students', sub: 'Best value group package', price: 6000 }
+        ]
+      },
+      wingsurf: {
+        title: 'Wing Surfing & Wing Foil',
+        subtitle: 'Master wind control quickly on lightweight inflatable wings',
+        img: 'https://static.tildacdn.one/tild3861-3337-4234-a262-393131303730/Nebula-7_copy-min.png',
+        note: 'Calm flat water at Hudayriyat Island speeds up your learning curve dramatically.',
+        tiers: [
+          { id: 'wing-foil', name: 'Wing Foil Intro Lesson', sub: 'Taster session + gear & vest', price: 450 },
+          { id: 'wing-5h', name: 'Wing Surfing 1-to-1 Course (5h)', sub: 'Complete progression package', price: 1500 }
+        ]
+      },
+      efoil: {
+        title: 'E-Foil Electric Surfboard',
+        subtitle: '1-hour flight session · All protective gear & remote control',
+        img: 'https://static.tildacdn.one/tild3532-6366-4331-a330-343733323864/Screenshot_2021-07-2.png',
+        note: 'All protective gear, helmet, impact vest & wireless speed controller included with every session.',
+        tiers: [
+          { id: 'efoil', name: 'E-Foil 1h Rental (Experienced)', sub: 'Board, battery & safety vest', price: 650 },
+          { id: 'efoil-lesson', name: 'E-Foil Coached Lesson (1:1–1:4)', sub: 'Full briefing + live instructor', price: 950 }
+        ]
+      },
+      sup: {
+        title: 'Stand-Up Paddleboard School',
+        subtitle: 'Board + paddle + leash + life vest at Yas Bay & Hudayriyat',
+        img: 'https://static.tildacdn.one/tild6264-3536-4265-a431-633133666539/paddleboarding1.jpeg',
+        note: 'Great core workout and peaceful sunset activity for every age.',
+        tiers: [
+          { id: 'sup', name: '1h SUP Rental', sub: 'Self-guided bay paddle', price: 90 },
+          { id: 'sup-pup', name: '1h SUP With Pup', sub: 'Dog-friendly board & vest', price: 150 },
+          { id: 'sup-lesson', name: '1h SUP Private Lesson', sub: 'Stroke technique & balance', price: 200 },
+          { id: 'sup-g5', name: 'Group of 5 Students (per person)', sub: '1h coached session', price: 150 },
+          { id: 'sup-g10', name: 'Group of 10 Students (per person)', sub: '1h coached session', price: 75 }
+        ]
+      },
+      vouchers: {
+        title: 'Gift Vouchers & Experiences',
+        subtitle: 'Give an unforgettable Abu Dhabi water adventure',
+        img: 'https://static.tildacdn.one/tild3964-6131-4635-a365-383430623935/img_5636_49697201097.jpg',
+        note: 'Instant digital voucher sent via WhatsApp or email. Valid at Yas Bay & Hudayriyat.',
+        tiers: [
+          { id: 'gv-sup', name: 'SUP 1h Lesson Gift Voucher', sub: 'Digital card · 1 guest', price: 200 },
+          { id: 'gv-foil', name: 'Kitesurf Foil Gift Voucher', sub: '1 coach · 1–4 students', price: 500 },
+          { id: 'gv-wing', name: 'Wing Surfing 1-to-1 Voucher', sub: 'Full 5h coaching', price: 1500 },
+          { id: 'gv-ks', name: 'Kitesurf Course Gift Voucher', sub: '1-on-1 full IKO course', price: 2200 }
+        ]
+      }
+    };
+
+    const SHOP_ITEMS = [
+      { id: 'sh-sup1', cat: 'sup', title: 'Aztron Inflatable SUP 10’6"', price: 1490, img: 'https://optim.tildacdn.one/tild3638-3936-4661-a262-306530626664/-/format/webp/photo.png.webp', desc: 'All-round double-chamber inflatable paddleboard + pump + carbon paddle + backpack.' },
+      { id: 'sh-sup2', cat: 'sup', title: 'Touring Hard Board 12’6"', price: 3200, img: 'https://static.tildacdn.one/tild6264-3536-4265-a431-633133666539/paddleboarding1.jpeg', desc: 'Sleek glide fiberglass touring SUP built for Abu Dhabi flat-water mornings.' },
+      { id: 'sh-kite1', cat: 'kites', title: 'Freeride Kite 12m (Demo)', price: 3950, img: 'https://static.tildacdn.one/tild3632-6233-4630-a239-323338363039/photo_2020-07-01_15-.jpg', desc: 'Stable upwind performance & effortless relaunch in 12–22 knot UAE breezes.' },
+      { id: 'sh-wing1', cat: 'kites', title: 'Performance Wing 5.0m²', price: 2450, img: 'https://static.tildacdn.one/tild3161-3033-4438-b931-303865633662/IMG_4742-medium.jpg', desc: 'Rigid handles, ultra-light canopy & reinforced leading edge for wing foiling.' },
+      { id: 'sh-bar', cat: 'kites', title: '4-Line Control Bar + Leash', price: 1450, img: 'https://static.tildacdn.one/tild3461-3235-4461-b865-373765326466/5376A0A7-90BB-45D8-B.JPG', desc: 'Quick-release safety system, Dyneema lines & ergonomic EVA grip.' },
+      { id: 'sh-bag', cat: 'accessories', title: 'Aztron Waterproof Gear Pack', price: 320, img: 'https://optim.tildacdn.one/tild3638-3936-4661-a262-306530626664/-/format/webp/photo.png.webp', desc: 'Dry-sealed roll-top watersports backpack for beach & boat trips.' },
+      { id: 'sh-shoe', cat: 'accessories', title: 'Reef Water Shoes (Unisex)', price: 165, img: 'https://static.tildacdn.one/tild3936-3834-4533-b338-336338303137/IMG_6957.JPG', desc: 'Quick-drain non-slip sole for paddleboarding, kayaking & rocky shores.' },
+      { id: 'sh-vest', cat: 'accessories', title: 'Impact Buoyancy Vest', price: 390, img: 'https://static.tildacdn.one/tild6434-3964-4035-a237-313037373430/IMG_0121.jpg', desc: 'Low-profile CE-approved watersports vest for kitesurfing, winging & e-foil.' }
+    ];
+
+    const LOCATIONS = {
+      yasbay: {
+        name: 'Yas Bay Waterfront (Flagship)',
+        address: 'Fun Fit Yas Bay — Yas Island, Abu Dhabi, UAE',
+        hours: 'Daily · 08:00 AM – 11:00 PM',
+        bestFor: 'Families, Tourists, JetSki, Sunset SUP, SUP with Pup & Pro Shop Pickup',
+        wind: 'Gentle sheltered water · Ideal for beginners & boat departures',
+        tags: ['JetSki', 'SUP & Pup', 'Kayak', 'Paddleboat', 'E-Foil', 'Boat Cruises', 'Shop Pickup'],
+        maps: 'https://www.google.com/maps/search/?api=1&query=Yas+Bay+Waterfront+Abu+Dhabi'
+      },
+      hudayriyat: {
+        name: 'Hudayriyat Island (Kite & Foil Center)',
+        address: 'Hudayriyat Island / Bab Al Nojoum Beachfront, Abu Dhabi',
+        hours: 'Daily · 08:00 AM – Sunset (Lessons by booking)',
+        bestFor: 'Kitesurfing, Wing Foiling, Windsurfing & Open-Water Progression',
+        wind: '12–18 kts clean NW thermal breeze · Wide shallow launch zone',
+        tags: ['Kitesurfing', 'Wing Foil', 'Windsurfing', 'E-Foil', 'SUP', 'IKO School'],
+        maps: 'https://www.google.com/maps/search/?api=1&query=Hudayriyat+Island+Abu+Dhabi'
+      },
+      alraha: {
+        name: 'Al Raha Canal → Yas Beach Mangroves',
+        address: 'Al Raha Beach Community Waterfront, Abu Dhabi',
+        hours: 'Daily · Morning & Sunset Tours',
+        bestFor: 'Scenic Boat Cruising, Mangrove Wildlife, Dog Trips & Corporate Outings',
+        wind: 'Glass-calm protected channel · Year-round comfort',
+        tags: ['Boat Cruise', 'Mangrove Tour', 'SUP with Pup', 'Corporate Groups', 'Sightseeing'],
+        maps: 'https://www.google.com/maps/search/?api=1&query=Al+Raha+Beach+Abu+Dhabi'
+      }
+    };
+
+    const BLOG_POSTS = [
+      {
+        title: 'The New eFoil Electric Surfboard — Abu Dhabi',
+        date: 'Guide · Updated 2026',
+        img: 'https://static.tildacdn.one/tild3532-6366-4331-a330-343733323864/Screenshot_2021-07-2.png',
+        excerpt: 'Learn how electric hydrofoiling lets you fly above calm Yas Bay water with zero wind required.',
+        content: 'Electric hydrofoils (eFoils) use a silent submerged electric motor and wireless handheld controller to lift the board cleanly out of the water. At Fun & Fit Club Abu Dhabi, most beginners stand up and glide within their very first 1-hour coached session! Book at Yas Bay or Hudayriyat with all safety vests and helmets provided.'
+      },
+      {
+        title: 'SUP / Stand-Up Paddleboard Advice & Tips — UAE',
+        date: 'Beginner Tips',
+        img: 'https://static.tildacdn.one/tild6264-3536-4265-a431-633133666539/paddleboarding1.jpeg',
+        excerpt: 'Best time of day, stance basics, bringing your dog, and where to paddle around Yas Island.',
+        content: 'Morning (7:30–10:30 AM) and late afternoon before sunset offer the smoothest glass-flat conditions in Abu Dhabi. Keep your feet shoulder-width apart, eyes on the horizon, and bend your knees slightly. Want to bring your dog? Ask for our wide SUP with Pup boards with canine life vests included!'
+      },
+      {
+        title: 'Kitesurf & Paddleboarding in Abu Dhabi Guide',
+        date: 'Complete Guide',
+        img: 'https://static.tildacdn.one/tild6535-3933-4161-a266-666162653166/pexels-pixabay-24857.jpg',
+        excerpt: 'Wind seasons, IKO progression steps, and why Hudayriyat Island is Abu Dhabi’s favorite kite beach.',
+        content: 'Abu Dhabi shines for kitesurfing thanks to reliable afternoon NW thermal winds and warm shallow waters at Hudayriyat Island. Our 3-level IKO course takes you from beach safety & kite control to body dragging, water starts, and independent upwind riding in 7 structured coaching hours.'
+      }
+    ];
+
+    const FAQS = [
+      { q: 'What is included with every rental or lesson?', a: 'All required watersports equipment (board, kite, paddle, kayak, or foil), CE-approved life vests, safety briefing, and free beach access when you book online. Just bring swimwear, sunscreen, and a towel.' },
+      { q: 'Where are Fun & Fit Club’s Abu Dhabi locations?', a: 'We operate across Yas Bay Waterfront (Yas Island), Hudayriyat Island (ideal for kitesurfing and wing foil), and scenic Al Raha Canal → Yas Beach Mangroves cruises. Opening hours are daily from 08:00 AM to 11:00 PM.' },
+      { q: 'Can I bring my dog for paddleboarding?', a: 'Yes! Our SUP With Pup experience (AED 150) is specifically designed for dog owners with extra-stable boards and dog life vests on calm morning waters. Book directly on this site or via WhatsApp!' },
+      { q: 'What is your weather and wind reschedule policy?', a: 'Safety always comes first. If wind conditions are too strong or unsuitable for your chosen sport (e.g., too light for kitesurfing), we happily reschedule your session free of charge or offer an alternative water activity such as SUP, kayaking, or eFoil.' },
+      { q: 'Do you host corporate events and school/group bookings?', a: 'Yes! We run tailored corporate team-building events for 10 to 100 participants with SUP relays, kayaking, beach volleyball, kitesurf tasters, sailing, and yacht charters. Use the interactive Corporate Quote Builder above for an instant estimate.' },
+      { q: 'How fast do you reply on WhatsApp & phone?', a: 'Call us directly on +971 52 709 9797 or message WhatsApp for instant replies from our 24/7 bilingual English & Arabic assistant, with human coach handover for safety or custom requests.' }
+    ];
+
+    /* Minimal EN / AR translations for live bilingual demo */
+    const I18N = {
+      en: {
+        top_wa: 'WhatsApp Instant Reply',
+        top_perk: 'Book Online & Get Free Beach Access · Daily 08:00–23:00',
+        brand_sub: 'CLUB · ABU DHABI',
+        nav_rentals: 'Rentals', nav_lessons: 'Lessons', nav_shop: 'Shop',
+        nav_events: 'Events', nav_corporate: 'Corporate', nav_locations: 'Locations',
+        nav_blog: 'Blog', nav_contact: 'Contact', btn_book_now: 'Book Now',
+        hero_pill_unified: 'Rentals · School · Shop · Events',
+        hero_pill_loc: 'Yas Bay & Hudayriyat Island',
+        hero_desc: 'Abu Dhabi’s unified watersports hub — combining FunFit Club rentals and Kitesurf-UAE’s IKO school & pro shop under one brand. Instant booking in English & Arabic.',
+        hero_cta_explore: 'Explore Activities →', hero_cta_wa: 'Book on WhatsApp',
+        hero_hint: 'Move cursor to ripple the water · Hover or click the golden + pin or switch scenes →',
+        cond_title: 'Live Water Conditions',
+        cond_wind: 'Wind (Hudayriyat)', cond_water: 'Water Temp',
+        cond_tide: 'Sea State', cond_calm: 'Light Chop',
+        cond_access: 'Beach Access', cond_free: 'FREE ✓',
+        qb_activity: 'Choose Activity', qb_location: 'Location', qb_date: 'Preferred Date', qb_guests: 'Guests', qb_btn: 'Check & Book →',
+        trust1_t: 'Instant 24/7 Replies', trust1_s: 'AI Assistant + WhatsApp in EN & AR',
+        trust2_t: 'IKO Certified School', trust2_s: 'Kitesurf, Wing Foil, E-Foil & SUP',
+        trust3_t: '3 Abu Dhabi Spots', trust3_s: 'Yas Bay · Hudayriyat · Al Raha',
+        trust4_t: 'One Unified Hub',
+        rent_eyebrow: 'Rentals · Boat Trips · Camps · Dog Friendly',
+        rent_title: 'Book Your Abu Dhabi Adventure',
+        rent_desc: 'Every real experience from FunFit Club & Kitesurf-UAE in one clean catalog — zero duplicate listings, real AED pricing, and free beach access when booking online.',
+        view_cart: 'View Cart',
+        f_all: 'All Experiences (14)', f_water: 'Boards & Paddle', f_adren: 'High Adrenaline',
+        f_boats: 'Boats & Tours', f_dogs: '🐾 Trips with Dogs', f_camps: 'Kids & Camps',
+        sch_eyebrow: 'Kitesurf-UAE School · Now Integrated',
+        sch_title: 'Lessons, Courses & Gift Vouchers',
+        sch_desc: 'Switch between sports to compare private, semi-private, and group pricing — all equipment, safety vests, and licensed instructors included.',
+        ev_pill: 'Featured Event · Limited Spots',
+        ev_title: 'Abu Dhabi Sunset Watersports Weekend',
+        ev_desc: 'Join Fun & Fit Club at Yas Bay & Hudayriyat Island for guided sunset SUP sessions, Wing Foil & E-Foil demos, dog-friendly morning paddles, beach volleyball, and exclusive on-site gear discounts!',
+        ev_wa: 'Book Event on WhatsApp', ev_qr: 'Venue QR Code', ev_pass: 'Reserve Pass — AED 199',
+        shop_eyebrow: 'Pro Gear Shop · Kites, Boards, Wings & Aztron Accessories',
+        shop_title: 'Shop Watersports Equipment',
+        shop_desc: 'Explore Aztron SUP boards, kites, wings, bars & beach accessories. Filter gear and add straight to your cart for Yas Bay pickup or UAE delivery.',
+        loc_eyebrow: 'Local SEO & Google Maps Ready',
+        loc_title: 'Our Abu Dhabi Locations',
+        loc_desc: 'Click any pin on the interactive coastline map to view hours, available sports, live wind guidance, and instant directions.',
+        corp_eyebrow: 'Groups of 10–100 · Instant Draft Quote',
+        corp_title: 'Corporate Events & Team Building',
+        corp_desc: 'Build your custom Abu Dhabi watersports day — get an instant estimated package and send the ready draft straight to our team on WhatsApp or email.',
+        rev_eyebrow: 'TripAdvisor Verified · Community Voices',
+        rev_title: 'Loved by Residents, Tourists & Pup Parents',
+        ai_fab: 'Ask AI Assistant · EN/AR'
+      },
+      ar: {
+        top_wa: 'رد فوري عبر واتساب',
+        top_perk: 'احجز أونلاين واحصل على دخول مجاني للشاطئ · يومياً 08:00–23:00',
+        brand_sub: 'نادي الرياضات المائية · أبوظبي',
+        nav_rentals: 'التأجير', nav_lessons: 'الدروس', nav_shop: 'المتجر',
+        nav_events: 'الفعاليات', nav_corporate: 'الشركات', nav_locations: 'المواقع',
+        nav_blog: 'المدونة', nav_contact: 'تواصل معنا', btn_book_now: 'احجز الآن',
+        hero_pill_unified: 'تأجير · مدرسة · متجر · فعاليات',
+        hero_pill_loc: 'ياس باي وجزيرة الحديريات',
+        hero_desc: 'منصة واحدة متكاملة للرياضات المائية في أبوظبي تجمع تأجير فن آند فيت كلوب ومدرسة ومتجر كايت سيرف الإمارات. حجز فوري بالعربية والإنجليزية.',
+        hero_cta_explore: 'استكشف الأنشطة ←', hero_cta_wa: 'احجز عبر واتساب',
+        hero_hint: 'حرّك المؤشر لصنع تموجات المياه · اضغط على النقاط الذهبية + أو بدّل المشهد ←',
+        cond_title: 'حالة البحر المباشرة',
+        cond_wind: 'الرياح (الحديريات)', cond_water: 'حرارة الماء',
+        cond_tide: 'حالة الأمواج', cond_calm: 'خفيفة ومناسبة',
+        cond_access: 'دخول الشاطئ', cond_free: 'مجاني ✓',
+        qb_activity: 'اختر النشاط', qb_location: 'الموقع', qb_date: 'التاريخ المفضل', qb_guests: 'عدد الأشخاص', qb_btn: 'تحقق واحجز ←',
+        trust1_t: 'رد فوري 24/7', trust1_s: 'مساعد ذكي وواتساب بالعربية والإنجليزية',
+        trust2_t: 'مدرسة معتمدة IKO', trust2_s: 'كايت سيرف، وينج فويل، إي-فويل، بادل بورد',
+        trust3_t: '3 مواقع في أبوظبي', trust3_s: 'ياس باي · الحديريات · الراحة',
+        trust4_t: 'هوية واحدة موحدة',
+        rent_eyebrow: 'تأجير · رحلات بحرية · مخيمات · رحلات مع الكلاب',
+        rent_title: 'احجز مغامرتك في أبوظبي',
+        rent_desc: 'جميع تجارب فن آند فيت كلوب وكايت سيرف الإمارات في مكان واحد — بدون تكرار، وبأسعار واضحة بالدرهم الإماراتي.',
+        view_cart: 'عرض السلة',
+        f_all: 'جميع التجارب (14)', f_water: 'الألواح والتجديف', f_adren: 'حماس وسرعة',
+        f_boats: 'القوارب والجولات', f_dogs: '🐾 رحلات مع الكلاب', f_camps: 'مخيمات الأطفال',
+        sch_eyebrow: 'مدرسة كايت سيرف الإمارات · مدمجة الآن',
+        sch_title: 'الدروس والدورات وقسائم الهدايا',
+        sch_desc: 'قارن بين الدروس الخاصة والثنائية والجماعية — تشمل جميع المعدات وسترات النجاة ومدربين معتمدين.',
+        ev_pill: 'فعالية مميزة · مقاعد محدودة',
+        ev_title: 'عطلة نهاية الأسبوع للرياضات المائية في أبوظبي',
+        ev_desc: 'انضم إلينا في ياس باي والحديريات لجلسات بادل بورد وقت الغروب، تجارب إي-فويل ووينج فويل، وتجديف صباحي مع الكلاب!',
+        ev_wa: 'احجز الفعالية عبر واتساب', ev_qr: 'رمز QR للموقع', ev_pass: 'احجز التذكرة — 199 درهم',
+        shop_eyebrow: 'متجر المعدات · كايت، ألواح، وينج وإكسسوارات',
+        shop_title: 'تسوق معدات الرياضات المائية',
+        shop_desc: 'متجر تفاعلي متكامل بدلاً من الصفحة الفارغة في الموقع القديم — استلام من ياس باي أو توصيل داخل الإمارات.',
+        loc_eyebrow: 'مواقعنا في أبوظبي',
+        loc_title: 'اكتشف مواقعنا على الساحل',
+        loc_desc: 'اضغط على أي دبوس في الخريطة التفاعلية لمعرفة ساعات العمل والأنشطة المتوفرة والاتجاهات.',
+        corp_eyebrow: 'مجموعات 10–100 · عرض سعر فوري',
+        corp_title: 'فعاليات الشركات وبناء الفرق',
+        corp_desc: 'صمّم يوم الرياضات المائية لشركتك واحصل على تقدير فوري جاهز للإرسال عبر واتساب أو البريد الإلكتروني.',
+        rev_eyebrow: 'تقييمات تريب أدفايزر ومجتمعنا',
+        rev_title: 'موثوق من السكان والسياح ومحبّي الكلاب',
+        ai_fab: 'المساعد الذكي · عربي/EN'
+      }
+    };
+
+    /* ============================================================
+       STATE & CATALOG LOOKUP
+       ============================================================ */
+    let currentLang = 'en';
+    let cart = [];
+    const CATALOG = {};
+    RENTALS.forEach(r => CATALOG[r.id] = { id: r.id, title: r.title, price: r.price, img: r.img, meta: r.loc });
+    SHOP_ITEMS.forEach(s => CATALOG[s.id] = { id: s.id, title: s.title, price: s.price, img: s.img, meta: 'Pro Shop Gear' });
+    Object.values(SCHOOL_DATA).forEach(sec => sec.tiers.forEach(t => {
+      if (!CATALOG[t.id]) CATALOG[t.id] = { id: t.id, title: t.name, price: t.price, img: sec.img, meta: sec.title };
+    }));
+    CATALOG['event-pass'] = {
+      id: 'event-pass', title: 'Sunset Watersports Weekend Pass', price: 199,
+      img: 'https://static.tildacdn.one/tild3566-6134-4635-a261-646238376434/corporate1.jpeg',
+      meta: 'Featured Event · Yas Bay & Hudayriyat'
+    };
+
+    /* ============================================================
+       HELPERS
+       ============================================================ */
+    const $ = sel => document.querySelector(sel);
+    const $$ = sel => document.querySelectorAll(sel);
+    const formatAED = n => 'AED ' + Number(n).toLocaleString('en-US');
+
+    function showToast(msg) {
+      const el = $('#toast');
+      el.textContent = msg;
+      el.classList.add('show');
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => el.classList.remove('show'), 2800);
+    }
+
+    function openModal(title, html) {
+      $('#modalTitle').textContent = title;
+      $('#modalBody').innerHTML = html;
+      $('#backdrop').classList.add('open');
+      $('#mainModal').classList.add('open');
+    }
+
+    function openCart() {
+      renderCart();
+      $('#backdrop').classList.add('open');
+      $('#cartDrawer').classList.add('open');
+    }
+
+    function closeAllOverlays() {
+      $('#backdrop').classList.remove('open');
+      $('#cartDrawer').classList.remove('open');
+      $('#mainModal').classList.remove('open');
+    }
+
+    /* ============================================================
+       RENDER RENTALS
+       ============================================================ */
+    function renderRentals(filter = 'all') {
+      const list = filter === 'all' ? RENTALS : RENTALS.filter(r => r.cat === filter);
+      $('#rentalsGrid').innerHTML = list.map(r => `
+        <article class="card">
+          <div class="card-media">
+            <img src="${r.img}" alt="${r.title}" loading="lazy" onerror="this.style.opacity='0.25'" />
+            ${r.badge ? `<span class="card-badge ${r.badgeCls}">${r.badge}</span>` : ''}
+            <span class="card-loc">📍 ${r.loc}</span>
+          </div>
+          <div class="card-body">
+            <div class="card-cat">${r.cat.toUpperCase()}</div>
+            <h3 class="card-title">${r.title}</h3>
+            <p class="card-text">${r.desc}</p>
+            <div class="card-meta">
+              <span>⏱ ${r.duration}</span>
+              <span>🎯 ${r.level}</span>
+            </div>
+            <div class="card-foot">
+              <div class="price-block">
+                <div class="price-main">${formatAED(r.price)}</div>
+                <div class="price-unit">incl. gear &amp; vest</div>
+              </div>
+              <div class="card-btns">
+                <a class="btn btn-outline btn-sm" style="padding:8px 11px;" title="WhatsApp Enquiry" href="https://wa.me/971527099797?text=${encodeURIComponent('Hi Fun & Fit Club! I want to book: ' + r.title + ' (AED ' + r.price + ')')}" target="_blank" rel="noopener">💬</a>
+                <button class="btn btn-gold btn-sm" onclick="addToCart('${r.id}')">Book +</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    /* ============================================================
+       RENDER SCHOOL COMPARATOR
+       ============================================================ */
+    function renderSchool(sport = 'kitesurf') {
+      const d = SCHOOL_DATA[sport];
+      $('#schoolPanel').innerHTML = `
+        <div class="school-visual">
+          <img src="${d.img}" alt="${d.title}" loading="lazy" onerror="this.style.opacity='0.3'" />
+          <div class="school-visual-badge">
+            <div style="font-size:0.74rem; color:var(--sun-gold); font-weight:800; text-transform:uppercase; letter-spacing:0.08em;">Included With Course</div>
+            <div style="font-size:0.86rem; margin-top:3px;">${d.note}</div>
+          </div>
+        </div>
+        <div class="school-info">
+          <span class="eyebrow aqua" style="margin-bottom:4px;">Fun &amp; Fit · Kitesurf School</span>
+          <h3 class="sec-title" style="font-size:1.75rem;">${d.title}</h3>
+          <p style="color:var(--muted); font-size:0.9rem; margin-top:4px;">${d.subtitle}</p>
+          <div class="tier-list">
+            ${d.tiers.map(t => `
+              <div class="tier-row">
+                <div>
+                  <div class="tier-name">${t.name}</div>
+                  <div class="tier-sub">${t.sub}</div>
+                </div>
+                <div class="tier-right">
+                  <span class="tier-price">${formatAED(t.price)}</span>
+                  <button class="btn btn-aqua btn-sm" onclick="addToCart('${t.id}')">Add</button>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <a href="https://wa.me/971527099797?text=${encodeURIComponent('Hi! I would like coaching advice for: ' + d.title)}" target="_blank" rel="noopener" class="btn btn-wa btn-sm">💬 Ask a Coach on WhatsApp</a>
+            <a href="tel:+971527099797" class="btn btn-outline btn-sm" dir="ltr">📞 +971 52 709 9797</a>
+          </div>
+        </div>
+      `;
+    }
+
+    /* ============================================================
+       RENDER SHOP
+       ============================================================ */
+    function renderShop(cat = 'all') {
+      const list = cat === 'all' ? SHOP_ITEMS : SHOP_ITEMS.filter(i => i.cat === cat);
+      $('#shopGrid').innerHTML = list.map(i => `
+        <article class="card">
+          <div class="card-media" style="height:175px;">
+            <img src="${i.img}" alt="${i.title}" loading="lazy" onerror="this.style.opacity='0.25'" />
+            <span class="card-badge aqua">In Stock</span>
+          </div>
+          <div class="card-body">
+            <div class="card-cat">${i.cat}</div>
+            <h3 class="card-title" style="font-size:1.03rem;">${i.title}</h3>
+            <p class="card-text" style="font-size:0.82rem;">${i.desc}</p>
+            <div class="card-foot">
+              <div class="price-block"><div class="price-main" style="font-size:1.15rem;">${formatAED(i.price)}</div></div>
+              <button class="btn btn-navy btn-sm" onclick="addToCart('${i.id}')">Add +</button>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    /* ============================================================
+       RENDER LOCATIONS
+       ============================================================ */
+    function renderLocation(key = 'yasbay') {
+      const l = LOCATIONS[key];
+      $$('.map-pin').forEach(p => p.classList.toggle('active', p.dataset.loc === key));
+      $('#locDetailCard').innerHTML = `
+        <div>
+          <div class="loc-tabs">
+            ${Object.entries(LOCATIONS).map(([k, v]) => `
+              <button class="chip ${k === key ? 'active' : ''}" onclick="renderLocation('${k}')">${v.name.split(' (')[0]}</button>
+            `).join('')}
+          </div>
+          <h3 style="font-family:var(--font-display); font-size:1.5rem; font-weight:900; color:var(--navy);">${l.name}</h3>
+          <div class="loc-meta-list">
+            <div class="loc-meta-row"><span>📍</span><span><strong>Address:</strong> ${l.address}</span></div>
+            <div class="loc-meta-row"><span>🕒</span><span><strong>Hours:</strong> ${l.hours}</span></div>
+            <div class="loc-meta-row"><span>💨</span><span><strong>Conditions:</strong> ${l.wind}</span></div>
+            <div class="loc-meta-row"><span>⭐</span><span><strong>Best For:</strong> ${l.bestFor}</span></div>
+          </div>
+          <div class="loc-tags">${l.tags.map(t => `<span class="loc-tag">${t}</span>`).join('')}</div>
+        </div>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <a href="${l.maps}" target="_blank" rel="noopener" class="btn btn-gold btn-sm">🧭 Google Maps Directions</a>
+          <a href="https://wa.me/971527099797?text=${encodeURIComponent('Hi! Sending a booking enquiry for ' + l.name)}" target="_blank" rel="noopener" class="btn btn-wa btn-sm">💬 WhatsApp Spot</a>
+          <a href="tel:+971527099797" class="btn btn-outline btn-sm" dir="ltr">📞 Call</a>
+        </div>
+      `;
+    }
+
+    /* ============================================================
+       RENDER BLOG & FAQ
+       ============================================================ */
+    function renderBlog() {
+      $('#blogGrid').innerHTML = BLOG_POSTS.map((b, idx) => `
+        <article class="card">
+          <div class="card-media" style="height:185px;">
+            <img src="${b.img}" alt="${b.title}" loading="lazy" onerror="this.style.opacity='0.25'" />
+            <span class="card-badge">${b.date}</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">${b.title}</h3>
+            <p class="card-text">${b.excerpt}</p>
+            <button class="btn btn-outline btn-sm" onclick="openBlog(${idx})">Read Guide →</button>
+          </div>
+        </article>
+      `).join('');
+    }
+    window.openBlog = function(idx) {
+      const b = BLOG_POSTS[idx];
+      openModal(b.title, `
+        <img src="${b.img}" alt="${b.title}" style="width:100%; height:220px; object-fit:cover; border-radius:12px; margin-bottom:16px;" />
+        <p style="font-size:0.96rem; line-height:1.7; color:var(--ink); margin-bottom:18px;">${b.content}</p>
+        <div style="display:flex; gap:10px; flex-wrap:wrap;">
+          <a href="https://wa.me/971527099797?text=${encodeURIComponent('Hi! I read your guide: ' + b.title + ' — can I book a session?')}" target="_blank" rel="noopener" class="btn btn-wa btn-sm">💬 Book on WhatsApp</a>
+          <button class="btn btn-gold btn-sm" onclick="closeAllOverlays(); location.hash='#rentals';">Browse Sessions</button>
+        </div>
+      `);
+    };
+
+    function renderFaq() {
+      $('#faqList').innerHTML = FAQS.map((f, i) => `
+        <div class="faq-item ${i === 0 ? 'open' : ''}">
+          <button class="faq-q" onclick="this.parentElement.classList.toggle('open')">
+            <span>${f.q}</span>
+            <span class="faq-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </button>
+          <div class="faq-a" style="${i === 0 ? 'max-height:220px' : ''}">
+            <div class="faq-a-inner">${f.a}</div>
+          </div>
+        </div>
+      `).join('');
+      $$('.faq-q').forEach(btn => btn.addEventListener('click', () => {
+        const ans = btn.nextElementSibling;
+        ans.style.maxHeight = btn.parentElement.classList.contains('open') ? ans.scrollHeight + 'px' : '0px';
+      }));
+    }
+
+    /* ============================================================
+       CART LOGIC
+       ============================================================ */
+    window.addToCart = function(id, customMeta = null, qtyToAdd = 1) {
+      const item = CATALOG[id];
+      if (!item) return;
+      const existing = cart.find(c => c.id === id && (!customMeta || c.meta === customMeta));
+      if (existing) existing.qty += qtyToAdd;
+      else cart.push({ ...item, meta: customMeta || item.meta, qty: qtyToAdd });
+      updateCartBadge();
+      showToast(`Added "${item.title}" to cart ✓`);
+    };
+    window.changeQty = function(idx, delta) {
+      cart[idx].qty += delta;
+      if (cart[idx].qty <= 0) cart.splice(idx, 1);
+      updateCartBadge();
+      renderCart();
+    };
+    function updateCartBadge() {
+      const count = cart.reduce((s, i) => s + i.qty, 0);
+      $('#cartBadge').textContent = count;
+      $('#inlineCartCount').textContent = count;
+    }
+    function renderCart() {
+      const container = $('#cartItems');
+      if (!cart.length) {
+        container.innerHTML = `<div style="text-align:center; padding:48px 14px; color:var(--muted);">
+          <div style="font-size:2.6rem; margin-bottom:10px;">🏄</div>
+          <strong>Your cart is empty</strong>
+          <p style="font-size:0.86rem; margin-top:6px;">Add rentals, lessons, event passes, or shop gear to build your booking.</p>
+        </div>`;
+        $('#cartTotal').textContent = 'AED 0';
+        return;
+      }
+      let total = 0;
+      container.innerHTML = cart.map((c, idx) => {
+        total += c.price * c.qty;
+        return `<div class="cart-item">
+          <img class="cart-item-img" src="${c.img}" alt="${c.title}" onerror="this.style.opacity='0.2'" />
+          <div style="flex:1;">
+            <div style="font-weight:800; font-size:0.9rem; color:var(--navy);">${c.title}</div>
+            <div style="font-size:0.74rem; color:var(--muted);">${c.meta}</div>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <div class="qty-ctrl">
+                <button class="qty-btn" onclick="changeQty(${idx}, -1)" aria-label="Decrease quantity"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
+                <span style="font-weight:800; font-size:0.85rem; min-width:16px; text-align:center;">${c.qty}</span>
+                <button class="qty-btn" onclick="changeQty(${idx}, 1)" aria-label="Increase quantity"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
+              </div>
+              <strong style="color:var(--sunset-coral);">${formatAED(c.price * c.qty)}</strong>
+            </div>
+          </div>
+        </div>`;
+      }).join('');
+      $('#cartTotal').textContent = formatAED(total);
+    }
+
+    function buildWhatsAppOrderText() {
+      const total = cart.reduce((s, i) => s + i.price * i.qty, 0);
+      const lines = cart.map(i => `• ${i.qty}× ${i.title} (${i.meta}) — ${formatAED(i.price * i.qty)}`);
+      return `Hi Fun & Fit Club! I'd like to book:\n${lines.join('\n')}\n\nEstimated Total: ${formatAED(total)}\nPlease confirm availability!`;
+    }
+
+    /* ============================================================
+       CORPORATE QUOTE BUILDER
+       ============================================================ */
+    function updateCorporateQuote() {
+      const guests = parseInt($('#corpGuests').value, 10);
+      $('#corpGuestsVal').textContent = guests;
+      const base = 1900;
+      const checked = Array.from($$('#corpActivities input:checked'));
+      $$('#corpActivities .check-pill').forEach(lbl => lbl.classList.toggle('checked', lbl.querySelector('input').checked));
+      let actTotal = 0;
+      const lines = [`<div class="quote-line"><span>Base Event Setup (${guests} guests)</span><strong>${formatAED(base)}</strong></div>`];
+      checked.forEach(inp => {
+        const pp = Number(inp.dataset.price);
+        const sub = pp * Math.round(guests * 0.55); // realistic blended per-guest allocation
+        actTotal += sub;
+        lines.push(`<div class="quote-line"><span>${inp.value}</span><strong>${formatAED(sub)}</strong></div>`);
+      });
+      const total = base + actTotal;
+      $('#corpTotal').textContent = formatAED(total);
+      $('#corpBreakdown').innerHTML = lines.join('') + `<div class="quote-line" style="border-bottom:none; padding-top:10px;"><strong>Per-person avg</strong><strong>${formatAED(Math.round(total / guests))}</strong></div>`;
+      return { guests, checked: checked.map(c => c.value), total };
+    }
+
+    /* ============================================================
+       MODALS: VENUE QR CODE
+       ============================================================ */
+    window.openQrModal = function() {
+      // Decorative crisp deterministic SVG QR-like preview representing wa.me/971527099797
+      const cells = [];
+      for (let r = 0; r < 17; r++) {
+        for (let c = 0; c < 17; c++) {
+          const inFinder = (r < 5 && c < 5) || (r < 5 && c > 11) || (r > 11 && c < 5);
+          const bit = ((r * 7 + c * 13 + r * c) % 3 === 0);
+          if (!inFinder && bit) cells.push(`<rect x="${c * 10 + 15}" y="${r * 10 + 15}" width="8" height="8" rx="1.5" fill="#0B1F2E"/>`);
+        }
+      }
+      const finder = (x, y) => `<rect x="${x}" y="${y}" width="48" height="48" rx="6" fill="none" stroke="#0B1F2E" stroke-width="6"/><rect x="${x+14}" y="${y+14}" width="20" height="20" rx="3" fill="#FF9D14"/>`;
+      openModal('Venue QR Code — Open WhatsApp', `
+        <div style="text-align:center;">
+          <p style="color:var(--muted); font-size:0.9rem; margin-bottom:16px;">On-site visitors at Yas Bay &amp; Hudayriyat scan this to open WhatsApp, claim event offers, and follow Fun &amp; Fit Club.</p>
+          <div style="display:inline-block; padding:16px; background:#fff; border:3px solid var(--sun-gold); border-radius:20px; box-shadow:var(--shadow-md);">
+            <svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+              <rect width="200" height="200" fill="#fff"/>
+              ${finder(15, 15)}${finder(137, 15)}${finder(15, 137)}
+              ${cells.join('')}
+            </svg>
+          </div>
+          <div style="margin-top:14px; font-weight:800; color:var(--teal);">wa.me/971527099797</div>
+          <div style="margin-top:14px; display:flex; gap:10px; justify-content:center; flex-wrap:wrap;">
+            <a href="https://wa.me/971527099797?text=Hi!%20I%20scanned%20the%20venue%20QR%20code%20at%20Fun%20%26%20Fit%20Club!" target="_blank" rel="noopener" class="btn btn-wa btn-sm">Open WhatsApp Link ↗</a>
+          </div>
+          <p style="font-size:0.74rem; color:var(--muted); margin-top:10px;">Demo QR visual — final print-ready vector QR generated upon launch.</p>
+        </div>
+      `);
+    };
+
+    /* ============================================================
+       INTERACTIVE HERO: PARALLAX + WATER RIPPLE CANVAS + SWITCHER
+       ============================================================ */
+    let activeScene = 0;
+    function setScene(i) {
+      activeScene = i;
+      $$('.hero-slide').forEach((s, idx) => s.classList.toggle('active', idx === i));
+      $$('.scene-tab').forEach((t, idx) => t.classList.toggle('active', idx === i));
+      const sc = HERO_SCENES[i];
+      if (currentLang === 'en') {
+        $('#heroTitle').innerHTML = sc.title;
+        $('#heroDesc').textContent = sc.desc;
+      }
+      $('#condWind').innerHTML = sc.wind;
+      if (sc.hs) {
+        $('#hsTag').textContent = sc.hs.tag;
+        $('#hsTitle').textContent = sc.hs.title;
+        $('#hsDesc').textContent = sc.hs.desc;
+        $('#hsPrice').textContent = sc.hs.price;
+        $('#hsAddBtn').setAttribute('onclick', `addToCart('${sc.hs.id}')`);
+      }
+    }
+
+    function initHeroCanvas() {
+      const hero = $('#home');
+      const bgWrap = $('#heroBgWrap');
+      const canvas = $('#heroCanvas');
+      const ctx = canvas.getContext('2d');
+      let ripples = [];
+      let w, h;
+      function resize() { w = canvas.width = hero.offsetWidth; h = canvas.height = hero.offsetHeight; }
+      resize();
+      window.addEventListener('resize', resize);
+
+      let lastRipple = 0;
+      hero.addEventListener('mousemove', e => {
+        const rect = hero.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        const px = (x / rect.width - 0.5) * -18;
+        const py = (y / rect.height - 0.5) * -12;
+        bgWrap.style.transform = `translate3d(${px}px, ${py}px, 0)`;
+        const now = performance.now();
+        if (now - lastRipple > 95) {
+          ripples.push({ x, y, r: 6, maxR: 85, alpha: 0.45, col: Math.random() > 0.4 ? '40,208,202' : '247,207,65' });
+          lastRipple = now;
+        }
+      });
+      hero.addEventListener('click', e => {
+        if (e.target.closest('button,a,input,select,form,.hero-side-card,.hotspot')) return;
+        const rect = hero.getBoundingClientRect();
+        ripples.push({ x: e.clientX - rect.left, y: e.clientY - rect.top, r: 8, maxR: 170, alpha: 0.72, col: '247,207,65' });
+      });
+
+      function tick() {
+        ctx.clearRect(0, 0, w, h);
+        ripples = ripples.filter(rp => rp.alpha > 0.015);
+        for (const rp of ripples) {
+          rp.r += 2.4;
+          rp.alpha *= 0.955;
+          ctx.beginPath();
+          ctx.arc(rp.x, rp.y, rp.r, 0, Math.PI * 2);
+          ctx.strokeStyle = `rgba(${rp.col}, ${rp.alpha.toFixed(3)})`;
+          ctx.lineWidth = 2;
+          ctx.stroke();
+        }
+        requestAnimationFrame(tick);
+      }
+      tick();
+    }
+
+    /* ============================================================
+       BILINGUAL AI ASSISTANT (EN & AR)
+       ============================================================ */
+    function addChatMsg(html, who = 'bot') {
+      const b = $('#chatBody');
+      const div = document.createElement('div');
+      div.className = `msg ${who}`;
+      div.innerHTML = html;
+      b.appendChild(div);
+      b.scrollTop = b.scrollHeight;
+    }
+
+    function getBotReply(text) {
+      const t = text.toLowerCase();
+      const isAr = /[\u0600-\u06FF]/.test(text) || currentLang === 'ar';
+      const waLink = `<br/><a href="https://wa.me/971527099797?text=${encodeURIComponent('Hi Fun & Fit Club! Enquiry from AI chat: ' + text)}" target="_blank" rel="noopener" style="display:inline-block;margin-top:6px;padding:4px 10px;background:#25D366;color:#fff;border-radius:999px;font-weight:700;font-size:0.76rem;">💬 Continue on WhatsApp</a>`;
+
+      if (t.includes('price') || t.includes('cost') || t.includes('سعر') || t.includes('كم')) {
+        return isAr
+          ? `أسعارنا الرئيسية بالدرهم الإماراتي:<br/>• بادل بورد / كاياك / بدال: <strong>90 درهم</strong><br/>• التجديف مع الكلاب: <strong>150 درهم</strong><br/>• جيت سكي: <strong>550 درهم</strong><br/>• إي-فويل: <strong>650 درهم</strong><br/>• درس كايت سيرف تجريبي: <strong>450 درهم</strong> (الدورة الكاملة 2,600 درهم)${waLink}`
+          : `Here are our popular AED rates:<br/>• SUP / Kayak / Paddleboat: <strong>AED 90</strong><br/>• SUP With Pup: <strong>AED 150</strong><br/>• Boat Cruise (1h): <strong>AED 350</strong><br/>• Kitesurf / Wing Foil / Windsurf Lesson: <strong>AED 450</strong> (Full 7h IKO course: AED 2,600)<br/>• JetSki: <strong>AED 550</strong> · E-Foil: <strong>AED 650</strong>${waLink}`;
+      }
+      if (t.includes('where') || t.includes('location') || t.includes('map') || t.includes('وين') || t.includes('موقع')) {
+        return isAr
+          ? `لدينا مواقع في <strong>ياس باي (جزيرة ياس)</strong>، <strong>جزيرة الحديريات</strong> (مثالية للكايت سيرف)، ورحلات <strong>قناة الراحة إلى مانغروف ياس</strong>. يومياً من 08:00 صباحاً حتى 11:00 مساءً.${waLink}`
+          : `Find us at <strong>Yas Bay Waterfront (Yas Island)</strong>, <strong>Hudayriyat Island</strong> (best for kitesurfing & wing foil), and <strong>Al Raha Canal → Yas Mangroves</strong>. Open daily 08:00 AM – 11:00 PM.${waLink}`;
+      }
+      if (t.includes('dog') || t.includes('pup') || t.includes('pet') || t.includes('كلب')) {
+        return isAr
+          ? `بالتأكيد! تجربة <strong>SUP With Pup</strong> متوفرة بسعر <strong>150 درهم</strong> وتشمل لوحاً عريضاً مستقراً وسترة نجاة لكلبك في مياه ياس باي الهادئة 🐾.${waLink}`
+          : `Yes! Our <strong>SUP With Pup</strong> trip is <strong>AED 150</strong> including a stable wide paddleboard and canine life vest on calm morning waters at Yas Bay 🐾.${waLink}`;
+      }
+      if (t.includes('weather') || t.includes('wind') || t.includes('cancel') || t.includes('طقس') || t.includes('رياح')) {
+        return isAr
+          ? `سلامتك أولاً! إذا كانت الرياح غير مناسبة للدرس، نعيد جدولة موعدك مجاناً أو نوفر نشاطاً بديلاً مثل البادل بورد أو الإي-فويل.${waLink}`
+          : `Safety comes first! If wind or sea conditions aren't suitable for kitesurfing or boat trips, we reschedule your session free of charge or offer an alternative activity (SUP, kayak, or e-Foil).${waLink}`;
+      }
+      if (t.includes('corporate') || t.includes('team') || t.includes('group') || t.includes('شرك')) {
+        return isAr
+          ? `ننظّم فعاليات الشركات من 10 إلى 100 شخص (ابتداءً من 1,900 درهم). جرّب حاسبة الأسعار في قسم <strong>الشركات</strong> أو راسلنا مباشرة!${waLink}`
+          : `We host corporate events for <strong>10–100 guests</strong> starting at AED 1,900 (SUP relays, kayaking, volleyball, sailing & yacht charters). Scroll to the Corporate Quote Builder for an instant draft!${waLink}`;
+      }
+      if (t.includes('phone') || t.includes('call') || t.includes('email') || t.includes('رقم')) {
+        return `Call us directly on <strong dir="ltr">+971 52 709 9797</strong> or email <strong>hich@kitesurf-uae.com</strong>. We're happy to help!${waLink}`;
+      }
+      return isAr
+        ? `أهلاً بك في فن آند فيت كلوب أبوظبي! يمكنني مساعدتك في <strong>الأسعار</strong>، <strong>المواقع</strong>، <strong>الرحلات مع الكلاب</strong>، <strong>سياسة الطقس</strong>، أو <strong>فعاليات الشركات</strong>. أو تواصل فوراً مع فريقنا:${waLink}`
+        : `Hi! I'm the 24/7 demo AI assistant for Fun & Fit Club Abu Dhabi. Ask me about <strong>prices</strong>, <strong>locations</strong>, <strong>SUP with Pup</strong>, <strong>weather policy</strong>, or <strong>corporate events</strong> — or tap below to chat directly with our team!${waLink}`;
+    }
+
+    /* ============================================================
+       LANGUAGE SWITCHER (EN / AR + Full RTL flip)
+       ============================================================ */
+    function applyLanguage(lang) {
+      currentLang = lang;
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      $$('.lang-btn').forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
+      $$('[data-i18n]').forEach(el => {
+        const key = el.dataset.i18n;
+        if (I18N[lang][key]) el.textContent = I18N[lang][key];
+      });
+      if (lang === 'ar') {
+        $('#heroTitle').innerHTML = 'اصنع <span class="accent">أمواجك</span> بمغامرات <span class="accent-aqua">لا تُنسى</span>';
+      } else {
+        setScene(activeScene);
+      }
+      showToast(lang === 'ar' ? 'تم التبديل إلى العربية ✓' : 'Switched to English ✓');
+    }
+
+    /* ============================================================
+       INIT ALL EVENTS
+       ============================================================ */
+    document.addEventListener('DOMContentLoaded', () => {
+      // Default date = tomorrow
+      const tomorrow = new Date(Date.now() + 86400000).toISOString().split('T')[0];
+      $('#qbDate').value = tomorrow;
+      $('#corpDate').value = tomorrow;
+
+      renderRentals('all');
+      renderSchool('kitesurf');
+      renderShop('all');
+      renderLocation('yasbay');
+      renderBlog();
+      renderFaq();
+      updateCorporateQuote();
+      initHeroCanvas();
+
+      // Welcome bot message
+      addChatMsg('👋 Welcome to <strong>Fun &amp; Fit Club Abu Dhabi</strong>! Ask me anything about rentals, kitesurf lessons, locations, dogs, or prices — in <strong>English</strong> or <strong>العربية</strong>.');
+
+      // Header scroll shadow
+      window.addEventListener('scroll', () => $('#siteHeader').classList.toggle('scrolled', window.scrollY > 30));
+
+      // Mobile nav
+      $('#mobileMenuBtn').addEventListener('click', () => $('#mobileNav').classList.toggle('open'));
+      $$('#mobileNav a').forEach(a => a.addEventListener('click', () => $('#mobileNav').classList.remove('open')));
+
+      // Language toggle
+      $$('.lang-btn').forEach(btn => btn.addEventListener('click', () => applyLanguage(btn.dataset.lang)));
+
+      // Scene switcher
+      $$('.scene-tab').forEach(btn => btn.addEventListener('click', () => setScene(Number(btn.dataset.scene))));
+      let autoRotate = setInterval(() => setScene((activeScene + 1) % HERO_SCENES.length), 6500);
+      $('#sceneSwitcher').addEventListener('click', () => { clearInterval(autoRotate); });
+
+      // Hotspot click toggle for touchscreens
+      $$('.hotspot-pin').forEach(pin => pin.addEventListener('click', e => {
+        e.stopPropagation();
+        const hs = pin.parentElement;
+        const wasOpen = hs.classList.contains('open');
+        $$('.hotspot').forEach(h => h.classList.remove('open'));
+        if (!wasOpen) hs.classList.add('open');
+      }));
+      document.addEventListener('click', () => $$('.hotspot').forEach(h => h.classList.remove('open')));
+
+      // Filter bars
+      $$('#rentalFilters .chip').forEach(chip => chip.addEventListener('click', () => {
+        $$('#rentalFilters .chip').forEach(c => c.classList.remove('active'));
+        chip.classList.add('active');
+        renderRentals(chip.dataset.filter);
+      }));
+      $$('#shopFilters .chip').forEach(chip => chip.addEventListener('click', () => {
+        $$('#shopFilters .chip').forEach(c => c.classList.remove('active'));
+        chip.classList.add('active');
+        renderShop(chip.dataset.shop);
+      }));
+      $$('#schoolTabs .school-tab').forEach(tab => tab.addEventListener('click', () => {
+        $$('#schoolTabs .school-tab').forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        renderSchool(tab.dataset.sport);
+      }));
+
+      // Map pins
+      $$('.map-pin').forEach(p => p.addEventListener('click', () => renderLocation(p.dataset.loc)));
+
+      // Quick Book form
+      $('#quickBookForm').addEventListener('submit', e => {
+        e.preventDefault();
+        const id = $('#qbActivity').value;
+        const loc = $('#qbLocation').value;
+        const date = $('#qbDate').value;
+        const guests = Number($('#qbGuests').value);
+        addToCart(id, `${loc} · ${date}`, guests);
+        openCart();
+      });
+
+      // Header Book button
+      $('#headerBookBtn').addEventListener('click', () => {
+        location.hash = '#rentals';
+        showToast('Pick an experience below or use the Quick Book bar!');
+      });
+
+      // Cart controls
+      $('#cartOpenBtn').addEventListener('click', openCart);
+      $('#backdrop').addEventListener('click', closeAllOverlays);
+      $('#checkoutWaBtn').addEventListener('click', () => {
+        if (!cart.length) return showToast('Add an item to your cart first.');
+        window.open(`https://wa.me/971527099797?text=${encodeURIComponent(buildWhatsAppOrderText())}`, '_blank', 'noopener');
+      });
+      $('#checkoutDemoBtn').addEventListener('click', () => {
+        if (!cart.length) return showToast('Add an item to your cart first.');
+        const total = cart.reduce((s, i) => s + i.price * i.qty, 0);
+        closeAllOverlays();
+        openModal('Demo Online Payment Confirmed ✓', `
+          <div style="text-align:center; padding:12px 0;">
+            <div style="font-size:3rem; margin-bottom:8px;">🎉</div>
+            <h3 style="font-family:var(--font-display); font-size:1.4rem; margin-bottom:8px;">Booking Request Ready!</h3>
+            <p style="color:var(--muted); font-size:0.9rem; margin-bottom:14px;">This is a demo preview — no real charge was made. On the live launch, your existing Booqable/Stripe payment checkout connects right here seamlessly.</p>
+            <div style="font-family:var(--font-display); font-size:1.8rem; font-weight:900; color:var(--teal); margin-bottom:16px;">${formatAED(total)}</div>
+            <a href="https://wa.me/971527099797?text=${encodeURIComponent(buildWhatsAppOrderText())}" target="_blank" rel="noopener" class="btn btn-wa">💬 Also Send Summary to WhatsApp</a>
+          </div>
+        `);
+      });
+
+      // Corporate Quote listeners
+      $('#corpGuests').addEventListener('input', updateCorporateQuote);
+      $$('#corpActivities input').forEach(inp => inp.addEventListener('change', updateCorporateQuote));
+      $('#corpWaBtn').addEventListener('click', () => {
+        const q = updateCorporateQuote();
+        const co = $('#corpCompany').value || 'Our Company';
+        const dt = $('#corpDate').value || 'TBD';
+        const loc = $('#corpLoc').value;
+        const msg = `Hi Fun & Fit Club! Corporate Event Quote Request:\nCompany: ${co}\nGuests: ${q.guests}\nDate: ${dt}\nVenue: ${loc}\nActivities: ${q.checked.join(', ')}\nDemo Estimate: ${formatAED(q.total)}`;
+        window.open(`https://wa.me/971527099797?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+      });
+      $('#corpEmailBtn').addEventListener('click', () => {
+        const q = updateCorporateQuote();
+        const co = $('#corpCompany').value || 'Our Company';
+        const subj = encodeURIComponent(`Corporate Watersports Quote — ${co} (${q.guests} Guests)`);
+        const body = encodeURIComponent(`Hello Fun & Fit Club Team,\n\nWe'd like a formal quote:\n• Company: ${co}\n• Date: ${$('#corpDate').value}\n• Guests: ${q.guests}\n• Venue: ${$('#corpLoc').value}\n• Activities: ${q.checked.join(', ')}\n• Online Demo Estimate: ${formatAED(q.total)}\n\nPlease contact us!`);
+        window.location.href = `mailto:hich@kitesurf-uae.com?subject=${subj}&body=${body}`;
+      });
+
+      // AI Assistant toggle & submit
+      $('#aiToggleBtn').addEventListener('click', () => $('#chatWindow').classList.toggle('open'));
+      $('#chatCloseBtn').addEventListener('click', () => $('#chatWindow').classList.remove('open'));
+      $$('.chat-chip').forEach(c => c.addEventListener('click', () => {
+        const q = c.dataset.ask;
+        addChatMsg(q, 'user');
+        setTimeout(() => addChatMsg(getBotReply(q), 'bot'), 320);
+      }));
+      $('#chatForm').addEventListener('submit', e => {
+        e.preventDefault();
+        const val = $('#chatInput').value.trim();
+        if (!val) return;
+        $('#chatInput').value = '';
+        addChatMsg(val, 'user');
+        setTimeout(() => addChatMsg(getBotReply(val), 'bot'), 380);
+      });
+
+      // Event countdown (rolling 8 days from load so always exciting in demo)
+      const target = Date.now() + (8 * 86400 + 14 * 3600 + 32 * 60 + 45) * 1000;
+      setInterval(() => {
+        const diff = Math.max(0, target - Date.now());
+        $('#cdDays').textContent = String(Math.floor(diff / 86400000)).padStart(2, '0');
+        $('#cdHours').textContent = String(Math.floor((diff % 86400000) / 3600000)).padStart(2, '0');
+        $('#cdMins').textContent = String(Math.floor((diff % 3600000) / 60000)).padStart(2, '0');
+        $('#cdSecs').textContent = String(Math.floor((diff % 60000) / 1000)).padStart(2, '0');
+      }, 1000);
+
+      // Escape key closes overlays
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape') { closeAllOverlays(); $('#chatWindow').classList.remove('open'); }
+      });
+
+      // Scroll reveal observer
+      const io = new IntersectionObserver(entries => {
+        entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+      }, { threshold: 0.12 });
+      $$('.reveal').forEach(el => io.observe(el));
+    });
+  </script>
+</body>
+</html>
